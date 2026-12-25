@@ -1,0 +1,2658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       SEO / SOCIAL SHARING
+       After upload, change socialpress.in in og:url and og:image
+       if your live domain is different. og-cover.jpg is 1200 x 630.
+       ============================================================ -->
+  <title>SocialPress Media Solutions | Web Development, SEO &amp; Digital Marketing Agency in Makrana</title>
+  <meta name="description" content="SocialPress Media Solutions is a digital agency in Makrana, Rajasthan. We build websites, WordPress and Shopify stores, Node.js web apps and run SEO, Google Ads and Meta Ads that grow Indian businesses.">
+  <meta name="author" content="SocialPress Media Solutions">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0E1224">
+  <meta name="google-site-verification" content="8IDvX4rT3iMJkDp84r9m_gqZx71Tp6ZgaHyWoVp11d0">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SocialPress Media Solutions">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="SocialPress Media Solutions | Big ideas. Built to perform.">
+  <meta property="og:description" content="Websites, web apps, SEO and paid campaigns for growing Indian businesses. Based in Makrana, Rajasthan.">
+  <meta property="og:url" content="https://socialpress.in/">
+  <meta property="og:image" content="https://socialpress.in/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SocialPress Media Solutions - Big ideas. Built to perform.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SocialPress Media Solutions | Big ideas. Built to perform.">
+  <meta name="twitter:description" content="Websites, web apps, SEO and paid campaigns for growing Indian businesses. Based in Makrana, Rajasthan.">
+  <meta name="twitter:image" content="https://socialpress.in/assets/og-cover.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FF5A36'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='800' text-anchor='middle' fill='%230E1224'%3ESP%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://videos.pexels.com">
+  <link rel="preload" as="image" href="assets/hero-poster.jpg" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400..800&amp;display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <style>
+    /* ============================================================
+       1. DESIGN TOKENS - edit brand colours and fonts here
+       ============================================================ */
+    :root {
+      --ink: #0E1224;
+      --ink-2: #171C33;
+      --ink-mute: #52576B;
+      --paper: #F7F1E7;
+      --paper-2: #FFFDF8;
+      --peach: #FFE5D9;
+      --coral: #FF5A36;
+      --coral-600: #E8431F;
+      --coral-700: #B83214;
+      --mango: #FFC247;
+      --mint: #6FE7C8;
+      --line: rgba(14, 18, 36, .12);
+      --line-dark: rgba(255, 255, 255, .12);
+      --font-display: "Bricolage Grotesque", "Trebuchet MS", sans-serif;
+      --font-body: "Manrope", "Segoe UI", sans-serif;
+      --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+      --container: 78rem;
+      --gutter: clamp(1.25rem, 4vw, 2.5rem);
+      --ease: cubic-bezier(.22, .61, .36, 1);
+      --shadow-sm: 0 12px 32px -16px rgba(14, 18, 36, .22);
+      --shadow-lg: 0 34px 64px -28px rgba(14, 18, 36, .34);
+    }
+
+    /* ============================================================
+       2. RESET AND BASE
+       ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 92px;
+      -webkit-text-size-adjust: 100%;
+      background: var(--ink);
+    }
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    img, svg, video { display: block; max-width: 100%; }
+    img { height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    ul, ol { margin: 0; padding: 0; list-style: none; }
+    h1, h2, h3, h4, p, blockquote { margin: 0; }
+    address { font-style: normal; }
+    [hidden] { display: none !important; }
+    ::selection { background: var(--mango); color: var(--ink); }
+    :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
+
+    .container { width: min(100% - (2 * var(--gutter)), var(--container)); margin-inline: auto; }
+    .section { position: relative; padding: clamp(5rem, 9vw, 8.25rem) 0; }
+    .svg-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    .skip-link {
+      position: fixed; top: 12px; left: 12px; z-index: 300;
+      padding: .8rem 1.1rem; border-radius: .7rem;
+      background: var(--mango); color: var(--ink); font-weight: 800;
+      transform: translateY(-180%); transition: transform .2s var(--ease);
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .icon {
+      width: 1.25em; height: 1.25em; flex: none;
+      fill: none; stroke: currentColor; stroke-width: 1.8;
+      stroke-linecap: round; stroke-linejoin: round;
+    }
+    .icon--fill { fill: currentColor; stroke: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    /* ============================================================
+       3. TYPOGRAPHY HELPERS
+       ============================================================ */
+    h1, h2, h3, .display {
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -.035em;
+    }
+    h2 {
+      font-size: clamp(2.15rem, 4.4vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -.04em;
+      text-wrap: balance;
+    }
+    .serif {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-style: italic;
+      letter-spacing: -.015em;
+      line-height: .95;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: .65rem;
+      margin-bottom: 1.05rem;
+      color: var(--coral-700);
+      font-size: .74rem; font-weight: 800; line-height: 1.4;
+      letter-spacing: .16em; text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 26px; height: 2px; border-radius: 2px; background: currentColor; flex: none; }
+    .eyebrow--mango { color: var(--mango); }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.28fr) minmax(0, .72fr);
+      gap: clamp(1.5rem, 5vw, 4.5rem);
+      align-items: end;
+      margin-bottom: clamp(2.5rem, 5vw, 4.25rem);
+    }
+    .section-head__copy {
+      justify-self: end; max-width: 34rem; padding-bottom: .4rem;
+      color: var(--ink-mute); font-size: clamp(1rem, 1.2vw, 1.08rem); line-height: 1.78;
+    }
+    .section-head--dark .section-head__copy { color: rgba(255, 255, 255, .7); }
+
+    /* ============================================================
+       4. BUTTONS
+       ============================================================ */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+      min-height: 3.25rem; padding: .85rem 1.55rem;
+      border: 1px solid transparent; border-radius: 999px;
+      font-family: var(--font-body); font-size: .95rem; font-weight: 800;
+      line-height: 1.2; letter-spacing: -.01em; white-space: nowrap;
+      transition: transform .25s var(--ease), background-color .25s var(--ease),
+                  border-color .25s var(--ease), color .25s var(--ease), box-shadow .25s var(--ease);
+    }
+    .btn .icon { width: 1.1em; height: 1.1em; transition: transform .25s var(--ease); }
+    .btn:hover .icon { transform: translate(2px, -2px); }
+    .btn--primary { background: var(--coral); color: var(--ink); box-shadow: 0 16px 34px -16px rgba(255, 90, 54, .85); }
+    .btn--primary:hover { background: var(--mango); transform: translateY(-2px); box-shadow: 0 20px 38px -16px rgba(255, 194, 71, .65); }
+    .btn--ghost {
+      background: rgba(255, 255, 255, .06); color: #fff; border-color: rgba(255, 255, 255, .38);
+      -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    }
+    .btn--ghost:hover { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .8); transform: translateY(-2px); }
+    .btn--down:hover .icon { transform: translateY(3px); }
+    .btn--ink { background: var(--ink); color: #fff; }
+    .btn--ink:hover { background: var(--coral); color: var(--ink); transform: translateY(-2px); }
+    .btn--outline { border-color: var(--line); color: var(--ink); background: transparent; }
+    .btn--outline:hover { border-color: var(--ink); background: var(--paper); transform: translateY(-2px); }
+    .btn--full { width: 100%; }
+    .btn:disabled { opacity: .74; cursor: wait; transform: none; }
+    .btn__spinner {
+      display: none; width: 1.05rem; height: 1.05rem; border-radius: 50%;
+      border: 2px solid rgba(14, 18, 36, .28); border-top-color: var(--ink);
+      animation: spin .75s linear infinite;
+    }
+    .btn.is-loading .btn__spinner { display: inline-block; }
+    .btn.is-loading .btn__icon { display: none; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ============================================================
+       5. SCROLL REVEAL, BLOBS AND FLOATING ANIMATIONS
+       ============================================================ */
+    .js .reveal {
+      opacity: 0; transform: translate3d(0, 24px, 0);
+      transition: opacity .75s var(--ease) var(--delay, 0ms), transform .75s var(--ease) var(--delay, 0ms);
+    }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+
+    .blob {
+      position: absolute; z-index: 0; border-radius: 50%;
+      pointer-events: none; will-change: transform;
+    }
+    @keyframes drift-a { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(-5rem, 3rem, 0) scale(1.12); } }
+    @keyframes drift-b { from { transform: translate3d(0, 0, 0) scale(1.05); } to { transform: translate3d(4rem, -2.5rem, 0) scale(.95); } }
+    @keyframes drift-c { 0%, 100% { transform: translate3d(0, 0, 0) scale(1); } 50% { transform: translate3d(2.5rem, -2rem, 0) scale(1.08); } }
+    @keyframes bob {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(var(--rot, 0deg)); }
+      50% { transform: translate3d(0, -11px, 0) rotate(var(--rot, 0deg)); }
+    }
+    @keyframes marquee { to { transform: translate3d(-50%, 0, 0); } }
+    @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(111, 231, 200, .5); } 70%, 100% { box-shadow: 0 0 0 9px rgba(111, 231, 200, 0); } }
+
+    /* ============================================================
+       6. HEADER AND MOBILE MENU
+       ============================================================ */
+    .site-header {
+      position: fixed; inset: 0 0 auto 0; z-index: 100;
+      padding: 1.05rem 0; color: #fff;
+      border-bottom: 1px solid transparent;
+      background: linear-gradient(180deg, rgba(6, 9, 20, .62) 0%, rgba(6, 9, 20, 0) 100%);
+      transition: background-color .3s var(--ease), padding .3s var(--ease),
+                  border-color .3s var(--ease), box-shadow .3s var(--ease);
+    }
+    .site-header.is-scrolled, .site-header.menu-open {
+      padding: .7rem 0;
+      background: rgba(8, 12, 26, .92);
+      border-bottom-color: rgba(255, 255, 255, .09);
+      box-shadow: 0 14px 40px -24px rgba(0, 0, 0, .85);
+      -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+    .logo { display: inline-flex; align-items: center; gap: .7rem; flex: none; color: #fff; line-height: 1; }
+    .logo__mark {
+      display: grid; place-items: center; width: 2.65rem; height: 2.65rem; flex: none;
+      border-radius: .85rem; background: linear-gradient(135deg, var(--coral) 0%, #FF875F 100%);
+      color: var(--ink); font-family: var(--font-display); font-weight: 800;
+      font-size: 1.08rem; letter-spacing: -.06em;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22), 0 10px 24px -12px rgba(255, 90, 54, .9);
+    }
+    .logo__text { display: flex; flex-direction: column; gap: .3rem; }
+    .logo__name { font-family: var(--font-display); font-size: 1.28rem; font-weight: 700; letter-spacing: -.035em; }
+    .logo__tag { font-size: .56rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: rgba(255, 255, 255, .62); }
+    .nav__links { display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2.1rem); }
+    .nav__link {
+      position: relative; padding: .45rem 0;
+      font-size: .9rem; font-weight: 600; color: rgba(255, 255, 255, .8); transition: color .2s;
+    }
+    .nav__link::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: -.15rem; height: 2px;
+      border-radius: 2px; background: var(--coral);
+      transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease);
+    }
+    .nav__link:hover, .nav__link.is-active { color: #fff; }
+    .nav__link:hover::after, .nav__link.is-active::after { transform: scaleX(1); }
+    .nav__actions { display: flex; align-items: center; gap: .75rem; }
+    .nav__cta { min-height: 2.75rem; padding: .7rem 1.25rem; font-size: .86rem; }
+    .nav-toggle {
+      display: none; width: 2.9rem; height: 2.9rem; padding: 0; flex: none;
+      align-items: center; justify-content: center; flex-direction: column; gap: .3rem;
+      border: 1px solid rgba(255, 255, 255, .24); border-radius: 50%; background: rgba(255, 255, 255, .06);
+    }
+    .nav-toggle span { display: block; width: 1.1rem; height: 2px; border-radius: 2px; background: #fff; transition: transform .3s var(--ease), opacity .2s; }
+    .nav-toggle.is-open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .nav-toggle.is-open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.is-open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+    .mobile-menu { display: none; }
+
+    /* ============================================================
+       7. HERO
+       ============================================================ */
+    .hero {
+      position: relative; isolation: isolate; overflow: hidden;
+      display: flex; align-items: center; min-height: 100vh; min-height: 100svh;
+      padding: clamp(8rem, 15vh, 10.5rem) 0 clamp(4.5rem, 8vh, 6.5rem);
+      background: #070A16; color: #fff;
+    }
+    .hero__media { position: absolute; inset: 0; z-index: -3; background: #070A16; }
+    .hero__poster, .hero__video {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; object-position: center;
+    }
+    .hero__poster { z-index: 0; }
+    .hero__video { z-index: 1; }
+    .hero__overlay {
+      position: absolute; inset: 0; z-index: -2; pointer-events: none;
+      background:
+        linear-gradient(90deg, rgba(7, 10, 22, .97) 0%, rgba(7, 10, 22, .9) 30%, rgba(7, 10, 22, .62) 62%, rgba(7, 10, 22, .55) 100%),
+        linear-gradient(180deg, rgba(7, 10, 22, .82) 0%, rgba(7, 10, 22, 0) 24%, rgba(7, 10, 22, .12) 62%, rgba(7, 10, 22, .94) 100%);
+    }
+    .hero__blobs { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+    .blob--hero-1 { width: 38rem; height: 38rem; top: -13rem; right: -11rem; background: radial-gradient(circle at 35% 35%, rgba(255, 90, 54, .58), rgba(255, 90, 54, 0) 68%); animation: drift-a 17s ease-in-out infinite alternate; }
+    .blob--hero-2 { width: 34rem; height: 34rem; bottom: -16rem; left: -10rem; background: radial-gradient(circle at 50% 50%, rgba(111, 231, 200, .22), rgba(111, 231, 200, 0) 68%); animation: drift-b 21s ease-in-out infinite alternate; }
+    .blob--hero-3 { width: 24rem; height: 24rem; top: 26%; left: 36%; background: radial-gradient(circle, rgba(255, 194, 71, .2), rgba(255, 194, 71, 0) 66%); animation: drift-c 18s ease-in-out infinite; }
+
+    .hero__inner {
+      position: relative; z-index: 5;
+      display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+      align-items: center; gap: clamp(2rem, 5vw, 4.5rem);
+    }
+    .hero__content { max-width: 44rem; }
+    .hero__badge {
+      display: inline-flex; align-items: center; gap: .55rem;
+      margin-bottom: 1.55rem; padding: .48rem .9rem .48rem .75rem;
+      border: 1px solid rgba(255, 255, 255, .18); border-radius: 999px;
+      background: rgba(255, 255, 255, .08);
+      -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+      font-size: .73rem; font-weight: 700; line-height: 1.4; letter-spacing: .1em;
+      text-transform: uppercase; color: rgba(255, 255, 255, .9);
+    }
+    .hero__badge .dot { width: .5rem; height: .5rem; border-radius: 50%; background: var(--mint); animation: pulse 2.4s ease-out infinite; flex: none; }
+    .hero__title {
+      font-size: clamp(2.95rem, 5.7vw, 5.4rem);
+      font-weight: 800; line-height: .98; letter-spacing: -.045em;
+      color: #fff; text-wrap: balance;
+    }
+    .hero__title .serif { color: var(--mango); font-size: 1.06em; }
+    .hero__lead {
+      max-width: 37rem; margin: 1.55rem 0 2.05rem;
+      color: rgba(255, 255, 255, .8); font-size: clamp(1rem, 1.25vw, 1.12rem); line-height: 1.78;
+    }
+    .hero__actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+    .hero__proof {
+      display: flex; flex-wrap: wrap; gap: .55rem 1.35rem;
+      margin-top: 2rem; font-size: .82rem; font-weight: 600; line-height: 1.5; color: rgba(255, 255, 255, .78);
+    }
+    .hero__proof li { display: inline-flex; align-items: center; gap: .45rem; }
+    .hero__proof .icon { width: .95rem; height: .95rem; color: var(--mint); }
+
+    .hero__scroll {
+      position: absolute; left: max(var(--gutter), calc((100vw - var(--container)) / 2)); bottom: 1.8rem; z-index: 5;
+      display: inline-flex; align-items: center; gap: .75rem;
+      font-size: .68rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 255, 255, .62);
+      transition: color .2s;
+    }
+    .hero__scroll:hover { color: #fff; }
+    .hero__scroll-line { position: relative; width: 2.6rem; height: 1px; background: rgba(255, 255, 255, .3); overflow: hidden; }
+    .hero__scroll-line::after { content: ""; position: absolute; inset: 0; background: var(--coral); transform: translateX(-100%); animation: scroll-line 2.2s ease-in-out infinite; }
+    @keyframes scroll-line { 0% { transform: translateX(-100%); } 55%, 100% { transform: translateX(100%); } }
+
+    /* Right-side hero composition */
+    .hero__visual {
+      position: relative; justify-self: end; width: 100%; max-width: 29rem; min-height: 29rem;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .hero__orbit { position: absolute; width: 27rem; height: 27rem; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .14); pointer-events: none; }
+    .hero__orbit::before { content: ""; position: absolute; inset: 2.4rem; border-radius: 50%; border: 1px dashed rgba(255, 255, 255, .16); }
+    .hero__orbit::after { content: ""; position: absolute; top: 9%; right: 17%; width: .8rem; height: .8rem; border-radius: 50%; background: var(--mango); box-shadow: 0 0 0 6px rgba(255, 194, 71, .15); }
+    .growth-card {
+      position: relative; z-index: 2; width: min(100%, 21.5rem); padding: 1.5rem;
+      border-radius: 1.75rem; border: 1px solid rgba(255, 255, 255, .22);
+      background: linear-gradient(150deg, rgba(255, 255, 255, .21) 0%, rgba(255, 255, 255, .07) 100%);
+      box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .75), inset 0 1px 0 rgba(255, 255, 255, .26);
+      -webkit-backdrop-filter: blur(22px) saturate(140%); backdrop-filter: blur(22px) saturate(140%);
+      --rot: 2.2deg; transform: rotate(var(--rot)); animation: bob 9s ease-in-out -3s infinite;
+    }
+    .growth-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: .75rem; }
+    .growth-card__live { display: inline-flex; align-items: center; gap: .45rem; font-size: .65rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--mint); }
+    .growth-card__live::before { content: ""; width: .42rem; height: .42rem; border-radius: 50%; background: currentColor; flex: none; animation: pulse 2.4s ease-out infinite; }
+    .growth-card__tag { flex: none; padding: .3rem .58rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .14); background: rgba(255, 255, 255, .09); font-size: .62rem; font-weight: 700; color: rgba(255, 255, 255, .72); white-space: nowrap; }
+    .growth-card__label { margin-top: 1.2rem; font-size: .8rem; color: rgba(255, 255, 255, .66); }
+    .growth-card__value { display: flex; align-items: baseline; gap: .7rem; margin-top: .1rem; }
+    .growth-card__value strong { font-family: var(--font-display); font-size: 3.2rem; font-weight: 800; line-height: 1.05; letter-spacing: -.05em; color: #fff; }
+    .growth-card__trend { display: inline-flex; align-items: center; gap: .2rem; padding: .25rem .5rem; border-radius: 999px; background: rgba(111, 231, 200, .16); color: var(--mint); font-size: .71rem; font-weight: 800; }
+    .growth-card__trend .icon { width: .8rem; height: .8rem; }
+    .growth-card__chart { margin-top: 1.1rem; padding: .8rem .8rem .55rem; border-radius: 1rem; background: rgba(6, 10, 24, .4); border: 1px solid rgba(255, 255, 255, .08); }
+    .growth-card__chart svg { width: 100%; height: auto; }
+    .growth-card__foot { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .95rem; }
+    .growth-card__foot span { padding: .3rem .58rem; border-radius: 999px; background: rgba(255, 255, 255, .07); font-size: .64rem; font-weight: 700; color: rgba(255, 255, 255, .72); }
+
+    .float-chip {
+      position: absolute; z-index: 3; display: flex; align-items: center; gap: .7rem;
+      padding: .68rem .95rem .68rem .68rem; border-radius: 1.15rem;
+      border: 1px solid rgba(255, 255, 255, .2);
+      background: rgba(16, 20, 38, .56);
+      box-shadow: 0 24px 50px -24px rgba(0, 0, 0, .85), inset 0 1px 0 rgba(255, 255, 255, .18);
+      -webkit-backdrop-filter: blur(16px) saturate(140%); backdrop-filter: blur(16px) saturate(140%);
+      white-space: nowrap; transform: rotate(var(--rot, 0deg));
+      animation: bob 7.5s ease-in-out var(--delay, 0s) infinite;
+    }
+    .float-chip__icon { display: grid; place-items: center; width: 2.35rem; height: 2.35rem; border-radius: .8rem; color: var(--ink); flex: none; }
+    .float-chip strong { display: block; font-family: var(--font-display); font-size: .95rem; font-weight: 700; line-height: 1.15; letter-spacing: -.02em; color: #fff; }
+    .float-chip small { display: block; margin-top: .12rem; font-size: .63rem; font-weight: 600; color: rgba(255, 255, 255, .62); }
+    .float-chip--seo { top: 3%; right: -5%; --rot: 3deg; --delay: -2.2s; }
+    .float-chip--seo .float-chip__icon { background: var(--mint); }
+    .float-chip--ads { bottom: 5%; right: 0; --rot: -2.5deg; --delay: -4.6s; animation-duration: 8.6s; }
+    .float-chip--ads .float-chip__icon { background: var(--mango); }
+    .float-chip--apps { top: 58%; left: -6%; --rot: -3deg; --delay: -1.1s; animation-duration: 8s; }
+    .float-chip--apps .float-chip__icon { background: var(--coral); }
+
+    /* ============================================================
+       8. MARQUEE STRIP
+       ============================================================ */
+    .marquee {
+      position: relative; z-index: 6; overflow: hidden;
+      padding: .95rem 0; background: var(--coral); color: var(--ink);
+      border-top: 1px solid rgba(14, 18, 36, .1); border-bottom: 1px solid rgba(14, 18, 36, .1);
+    }
+    .marquee__track { display: flex; width: max-content; animation: marquee 34s linear infinite; }
+    .marquee:hover .marquee__track { animation-play-state: paused; }
+    .marquee__group { display: flex; align-items: center; gap: 2rem; padding-right: 2rem; flex: none; }
+    .marquee__item {
+      display: inline-flex; align-items: center; gap: 2rem; white-space: nowrap;
+      font-family: var(--font-display); font-size: .92rem; font-weight: 800;
+      line-height: 1.3; letter-spacing: .08em; text-transform: uppercase;
+    }
+    .marquee__item .icon { width: .95rem; height: .95rem; color: var(--paper-2); }
+
+    /* ============================================================
+       9. SERVICES
+       ============================================================ */
+    .services { overflow: hidden; background: var(--paper); }
+    .services__blob { width: 34rem; height: 34rem; top: 4rem; right: -18rem; background: radial-gradient(circle, rgba(255, 194, 71, .3), rgba(255, 194, 71, 0) 68%); animation: drift-c 20s ease-in-out infinite; }
+    .services .container { position: relative; z-index: 1; }
+
+    .capabilities {
+      display: flex; align-items: flex-start; gap: .7rem 1.5rem;
+      margin-bottom: 1.9rem; padding: 1.15rem 1.3rem;
+      border: 1px dashed rgba(14, 18, 36, .22); border-radius: 1.25rem;
+      background: rgba(255, 253, 248, .55);
+    }
+    .capabilities__label { flex: none; padding-top: .32rem; font-size: .67rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--coral-700); }
+    .capabilities__list { display: flex; flex-wrap: wrap; gap: .45rem; }
+    .capabilities__list li {
+      padding: .32rem .72rem; border: 1px solid var(--line); border-radius: 999px;
+      background: var(--paper-2); color: #33374E; font-size: .77rem; font-weight: 600; line-height: 1.55; white-space: nowrap;
+    }
+
+    .services-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.15rem; }
+    .service-card {
+      grid-column: span 3; position: relative; overflow: hidden;
+      display: flex; flex-direction: column; min-height: 16.5rem; padding: 1.65rem;
+      border: 1px solid var(--line); border-radius: 1.4rem; background: var(--paper-2);
+      color: var(--ink);
+      transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s var(--ease), background-color .35s var(--ease);
+    }
+    .service-card:nth-child(n+5) { grid-column: span 4; }
+    .service-card::before {
+      content: ""; position: absolute; top: 0; left: 1.65rem; right: 1.65rem; height: 3px;
+      border-radius: 0 0 3px 3px; background: linear-gradient(90deg, var(--coral), var(--mango));
+      transform: scaleX(0); transform-origin: left; transition: transform .4s var(--ease);
+    }
+    .service-card:hover { transform: translateY(-6px); border-color: rgba(14, 18, 36, .28); background: #fff; box-shadow: var(--shadow-lg); }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-card__top { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+    .service-card__icon { display: grid; place-items: center; width: 3.1rem; height: 3.1rem; border-radius: 1rem; background: rgba(255, 90, 54, .13); color: var(--coral-700); transition: background-color .3s var(--ease), color .3s var(--ease), transform .3s var(--ease); }
+    .service-card:nth-child(3n+2) .service-card__icon { background: rgba(255, 194, 71, .28); color: #8A5600; }
+    .service-card:nth-child(3n) .service-card__icon { background: rgba(111, 231, 200, .28); color: #0D5C4A; }
+    .service-card:hover .service-card__icon { background: var(--ink); color: var(--mango); transform: rotate(-5deg); }
+    .service-card__icon .icon { width: 1.55rem; height: 1.55rem; }
+    .service-card__num { font-family: var(--font-serif); font-style: italic; font-size: 1.65rem; line-height: 1; color: rgba(14, 18, 36, .35); }
+    .service-card__body { display: flex; flex-direction: column; flex: 1; }
+    .service-card__title { margin-bottom: .62rem; font-size: 1.24rem; font-weight: 700; line-height: 1.18; letter-spacing: -.03em; }
+    .service-card__text { color: var(--ink-mute); font-size: .9rem; line-height: 1.7; }
+    .service-card__arrow {
+      position: absolute; right: 1.25rem; bottom: 1.25rem;
+      display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%;
+      background: var(--ink); color: var(--mango); opacity: 0; transform: translate(-6px, 6px);
+      transition: opacity .3s var(--ease), transform .3s var(--ease);
+    }
+    .service-card__arrow .icon { width: 1rem; height: 1rem; }
+    .service-card:hover .service-card__arrow, .service-card:focus-visible .service-card__arrow { opacity: 1; transform: translate(0, 0); }
+
+    /* ============================================================
+       9B. TECHNICAL PLATFORMS SLIDER
+       Logo tiles scroll in two rows, in opposite directions.
+       The first group in each row is the real list; the second group
+       is an aria-hidden copy that makes the scroll loop smoothly.
+       ============================================================ */
+    .platforms { position: relative; margin-top: clamp(3.25rem, 6vw, 5.25rem); }
+    .platforms__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: .8rem 2.5rem; margin-bottom: 2rem; }
+    .platforms__title { font-size: clamp(1.9rem, 3.4vw, 3rem); }
+    .platforms__title .serif { color: var(--coral-700); }
+    .platforms__copy { max-width: 31rem; color: var(--ink-mute); font-size: .96rem; line-height: 1.78; }
+    .platforms__viewport {
+      position: relative; overflow: hidden; padding: .5rem 0 .9rem;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+    }
+    .platforms__row { display: flex; width: max-content; animation: platforms-scroll 46s linear infinite; will-change: transform; }
+    .platforms__row + .platforms__row { margin-top: 1rem; }
+    .platforms__row--reverse { animation-direction: reverse; animation-duration: 52s; }
+    .platforms__viewport:hover .platforms__row, .platforms__viewport:focus-within .platforms__row { animation-play-state: paused; }
+    @keyframes platforms-scroll { to { transform: translate3d(-50%, 0, 0); } }
+    .platforms__group { display: flex; align-items: center; gap: 1rem; flex: none; margin: 0; padding: 0 1rem 0 0; list-style: none; }
+    .platform-tile {
+      --brand: #21759B;
+      display: inline-flex; align-items: center; gap: .8rem;
+      padding: .55rem 1.15rem .55rem .55rem;
+      border: 1px solid var(--line); border-radius: 1.15rem;
+      background: var(--paper-2);
+      box-shadow: 0 14px 28px -24px rgba(14, 18, 36, .65);
+      white-space: nowrap;
+      transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease), background-color .3s var(--ease);
+    }
+    .platform-tile:hover { transform: translateY(-4px); border-color: rgba(14, 18, 36, .22); background: #fff; box-shadow: var(--shadow-lg); }
+    .platform-tile__icon {
+      display: grid; place-items: center; flex: none; width: 2.8rem; height: 2.8rem;
+      border-radius: .9rem; color: var(--brand); background: rgba(14, 18, 36, .055);
+      background: color-mix(in srgb, var(--brand) 14%, #fff);
+      transition: background-color .3s var(--ease), color .3s var(--ease), transform .3s var(--ease);
+    }
+    .platform-tile:hover .platform-tile__icon { background: var(--brand); color: #fff; transform: rotate(-6deg) scale(1.05); }
+    .platform-tile__logo { display: block; width: 1.6rem; height: 1.6rem; fill: currentColor; stroke: none; }
+    .platform-tile__logo--wide { width: 1.95rem; height: 1.6rem; }
+    .platform-tile__mark { font-family: var(--font-display); font-size: .92rem; font-weight: 800; line-height: 1; letter-spacing: -.04em; }
+    .platform-tile__name { font-family: var(--font-display); font-size: 1rem; font-weight: 700; line-height: 1.2; letter-spacing: -.02em; color: var(--ink); }
+
+    /* ============================================================
+       10. STATS PANEL
+       ============================================================ */
+    .stats { position: relative; padding: 0 0 clamp(5rem, 8vw, 7rem); background: var(--paper); }
+    .stats__panel {
+      position: relative; overflow: hidden; isolation: isolate;
+      padding: clamp(2rem, 5vw, 4.5rem);
+      border-radius: clamp(1.75rem, 3vw, 2.5rem); background: var(--ink); color: #fff;
+    }
+    .stats__blob-1 { width: 30rem; height: 30rem; top: -16rem; right: -9rem; background: radial-gradient(circle, rgba(255, 90, 54, .5), rgba(255, 90, 54, 0) 68%); animation: drift-a 19s ease-in-out infinite alternate; }
+    .stats__blob-2 { width: 26rem; height: 26rem; bottom: -15rem; left: 18%; background: radial-gradient(circle, rgba(111, 231, 200, .2), rgba(111, 231, 200, 0) 68%); animation: drift-b 23s ease-in-out infinite alternate; }
+    .stats__panel > *:not(.blob) { position: relative; z-index: 1; }
+    .stats__intro { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(1.5rem, 5vw, 4.5rem); align-items: end; }
+    .stats__title { font-size: clamp(2rem, 3.7vw, 3.25rem); line-height: 1.04; color: #fff; }
+    .stats__title .serif { color: var(--mango); }
+    .stats__copy { max-width: 28rem; justify-self: end; padding-bottom: .35rem; color: rgba(255, 255, 255, .68); font-size: .98rem; line-height: 1.78; }
+    .stats__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; margin-top: clamp(2.2rem, 4vw, 3.25rem); padding-top: clamp(1.9rem, 3.5vw, 2.75rem); border-top: 1px solid rgba(255, 255, 255, .13); }
+    .stat { min-width: 0; }
+    .stat + .stat { padding-left: clamp(1.1rem, 2.6vw, 2.4rem); border-left: 1px solid rgba(255, 255, 255, .13); }
+    .stat__value { display: block; font-family: var(--font-display); font-size: clamp(2.8rem, 5.3vw, 5rem); font-weight: 800; line-height: .95; letter-spacing: -.055em; color: var(--mango); font-variant-numeric: tabular-nums; }
+    .stat__label { display: flex; align-items: center; gap: .5rem; margin-top: .9rem; font-size: .92rem; font-weight: 600; line-height: 1.45; color: rgba(255, 255, 255, .84); }
+    .stat__label::before { content: ""; width: .4rem; height: .4rem; border-radius: 50%; background: var(--coral); flex: none; }
+
+    /* ============================================================
+       11. PORTFOLIO
+       ============================================================ */
+    .work { overflow: hidden; background: var(--ink); color: #fff; }
+    .work__blob { width: 36rem; height: 36rem; top: -12rem; right: -14rem; background: radial-gradient(circle, rgba(255, 90, 54, .32), rgba(255, 90, 54, 0) 68%); animation: drift-a 22s ease-in-out infinite alternate; }
+    .work__blob-2 { width: 30rem; height: 30rem; bottom: -16rem; left: -14rem; background: radial-gradient(circle, rgba(111, 231, 200, .15), rgba(111, 231, 200, 0) 68%); animation: drift-b 24s ease-in-out infinite alternate; }
+    .work .container { position: relative; z-index: 1; }
+    .work .eyebrow { color: var(--mango); }
+    .work h2 .serif { color: var(--mango); }
+    .work :focus-visible { outline-color: var(--mango); }
+    .work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.5rem); }
+    .work-card {
+      display: flex; flex-direction: column; padding: .65rem .65rem 1.35rem;
+      border: 1px solid rgba(255, 255, 255, .1); border-radius: 1.5rem;
+      background: rgba(255, 255, 255, .045);
+      transition: transform .4s var(--ease), border-color .4s var(--ease), background-color .4s var(--ease), box-shadow .4s var(--ease);
+    }
+    .work-card:hover { transform: translateY(-6px); border-color: rgba(255, 255, 255, .26); background: rgba(255, 255, 255, .07); box-shadow: 0 34px 60px -30px rgba(0, 0, 0, .9); }
+    .work-card__media { position: relative; overflow: hidden; aspect-ratio: 900 / 650; border-radius: 1.05rem; background: var(--ink-2); }
+    .work-card__media img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.94) contrast(1.02); transition: transform .8s var(--ease), filter .5s var(--ease); }
+    .work-card:hover .work-card__media img { transform: scale(1.055); filter: saturate(1.06) contrast(1.02); }
+    .work-card__media::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(8, 11, 24, .55) 0%, rgba(8, 11, 24, 0) 34%, rgba(8, 11, 24, 0) 70%, rgba(8, 11, 24, .38) 100%); }
+    .work-card__badges { position: absolute; top: .8rem; left: .8rem; right: .8rem; z-index: 1; display: flex; flex-wrap: wrap; gap: .4rem; }
+    .badge {
+      display: inline-flex; align-items: center; padding: .36rem .66rem; border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, .16); background: rgba(10, 14, 28, .68);
+      -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+      color: rgba(255, 255, 255, .9); font-size: .64rem; font-weight: 800; line-height: 1.25; letter-spacing: .07em; text-transform: uppercase;
+    }
+    .work-card__body { display: flex; flex: 1; flex-direction: column; gap: .5rem; padding: 1.1rem .55rem 0; }
+    .work-card__meta { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .5rem; color: var(--mango); font-size: .67rem; font-weight: 800; line-height: 1.5; letter-spacing: .09em; text-transform: uppercase; }
+    .work-card__meta span[aria-hidden="true"] { color: rgba(255, 255, 255, .35); }
+    .work-card__title { font-size: 1.45rem; font-weight: 700; line-height: 1.15; letter-spacing: -.03em; color: #fff; }
+    .work-card__text { color: rgba(255, 255, 255, .66); font-size: .92rem; line-height: 1.7; }
+    .work__footnote { margin-top: 2.2rem; text-align: center; color: rgba(255, 255, 255, .55); font-size: .84rem; line-height: 1.75; }
+    .work__footnote a { color: #fff; font-weight: 700; text-decoration: underline; text-decoration-color: var(--coral); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+    .work__footnote a:hover { color: var(--mango); }
+    .work-card__title a { color: inherit; text-decoration: none; }
+    .work-card__title a:hover { color: var(--mango); }
+    .work-card__title a:focus-visible { outline: 2px solid var(--mango); outline-offset: 4px; border-radius: .25rem; }
+    .work-card__visit { display: inline-flex; align-items: center; gap: .4rem; align-self: flex-start; margin-top: .4rem; color: var(--mango); font-size: .84rem; font-weight: 800; text-decoration: underline; text-decoration-color: rgba(255, 194, 71, .5); text-decoration-thickness: 1.5px; text-underline-offset: 4px; transition: color .3s var(--ease); }
+    .work-card__visit .icon { width: 1rem; height: 1rem; transition: transform .3s var(--ease); }
+    .work-card__visit:hover { color: #fff; }
+    .work-card__visit:hover .icon { transform: translateX(3px); }
+
+    /* ============================================================
+       12. WHY US + PROCESS
+       ============================================================ */
+    .process { overflow: hidden; background: var(--paper-2); }
+    .process__blob { width: 30rem; height: 30rem; top: 14%; left: -19rem; background: radial-gradient(circle, rgba(111, 231, 200, .24), rgba(111, 231, 200, 0) 68%); animation: drift-c 20s ease-in-out infinite; }
+    .process .container { position: relative; z-index: 1; }
+    .why-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; margin-bottom: clamp(4rem, 8vw, 6.5rem); }
+    .why-card {
+      position: relative; overflow: hidden; padding: clamp(1.6rem, 2.5vw, 2.25rem);
+      border: 1px solid var(--line); border-radius: 1.5rem; background: var(--paper);
+      transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+    }
+    .why-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+    .why-card--dark { border-color: transparent; background: var(--ink); color: #fff; }
+    .why-card__top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 2rem; }
+    .why-card__icon { display: grid; place-items: center; width: 3.1rem; height: 3.1rem; border-radius: 1rem; background: var(--coral); color: var(--ink); }
+    .why-card:nth-child(2) .why-card__icon { background: var(--mango); }
+    .why-card:nth-child(3) .why-card__icon { background: var(--mint); }
+    .why-card__icon .icon { width: 1.5rem; height: 1.5rem; }
+    .why-card__num { font-family: var(--font-serif); font-style: italic; font-size: 2rem; line-height: 1; color: var(--coral-600); }
+    .why-card--dark .why-card__num { color: var(--mango); }
+    .why-card h3 { margin-bottom: .7rem; font-size: 1.4rem; font-weight: 700; line-height: 1.16; letter-spacing: -.03em; }
+    .why-card p { color: var(--ink-mute); font-size: .94rem; line-height: 1.74; }
+    .why-card--dark p { color: rgba(255, 255, 255, .7); }
+
+    .process__head { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2.6rem; }
+    .process__title { font-size: clamp(1.85rem, 3vw, 2.6rem); line-height: 1.08; letter-spacing: -.035em; }
+    .process__title .serif { color: var(--coral-600); }
+    .process__copy { max-width: 24rem; padding-bottom: .3rem; color: var(--ink-mute); font-size: .96rem; line-height: 1.72; }
+    .process-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1rem, 2.4vw, 2.25rem); }
+    .process-step { position: relative; }
+    .process-step__top { display: flex; align-items: center; gap: .9rem; margin-bottom: 1.35rem; }
+    .process-step__top::after {
+      content: ""; flex: 1; height: 1px; margin-right: calc(-1 * clamp(1rem, 2.4vw, 2.25rem));
+      background: repeating-linear-gradient(90deg, rgba(14, 18, 36, .27) 0 5px, transparent 5px 11px);
+    }
+    .process-step:last-child .process-step__top::after { display: none; }
+    .process-step__num {
+      display: grid; place-items: center; width: 4rem; height: 4rem; flex: none;
+      border: 1px solid rgba(14, 18, 36, .2); border-radius: 50%; background: var(--paper-2);
+      font-family: var(--font-serif); font-style: italic; font-size: 1.7rem; line-height: 1; color: var(--ink);
+      transition: background-color .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease), transform .3s var(--ease);
+    }
+    .process-step:hover .process-step__num { transform: translateY(-3px); border-color: var(--coral); background: var(--coral); }
+    .process-step:last-child .process-step__num { border-color: var(--ink); background: var(--ink); color: var(--mango); }
+    .process-step__icon { display: none; }
+    .process-step h3 { margin-bottom: .6rem; font-size: 1.38rem; font-weight: 700; line-height: 1.15; letter-spacing: -.03em; }
+    .process-step p { color: var(--ink-mute); font-size: .93rem; line-height: 1.74; }
+    .process-step .process-step__meta { display: flex; flex-wrap: wrap; gap: .3rem .45rem; margin-top: 1rem; color: var(--coral-700); font-size: .66rem; font-weight: 800; line-height: 1.6; letter-spacing: .09em; text-transform: uppercase; }
+    .process-step__meta span[aria-hidden="true"] { color: rgba(14, 18, 36, .3); }
+
+    /* ============================================================
+       13. FOUNDERS
+       ============================================================ */
+    .founders { overflow: hidden; background: var(--peach); }
+    .founders::before { content: ""; position: absolute; top: -13rem; right: -9rem; width: 36rem; height: 36rem; border-radius: 50%; background: radial-gradient(circle at 40% 40%, rgba(255, 90, 54, .25), rgba(255, 90, 54, 0) 68%); pointer-events: none; }
+    .founders .container { position: relative; z-index: 1; }
+    .founders .section-head__copy { color: #5C473F; }
+    .founder-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2.4vw, 1.75rem); }
+    .founder-card {
+      position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;
+      min-height: 25rem; padding: clamp(1.75rem, 3.4vw, 3rem);
+      border-radius: 1.9rem;
+      transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+    }
+    .founder-card:hover { transform: translateY(-6px); box-shadow: 0 36px 70px -34px rgba(55, 24, 12, .45); }
+    .founder-card--ink { background: var(--ink); color: #fff; }
+    .founder-card--coral { background: var(--coral); color: var(--ink); }
+    .founder-card::before { content: ""; position: absolute; right: -6rem; top: -8rem; width: 21rem; height: 21rem; border: 1px solid rgba(255, 255, 255, .14); border-radius: 50%; pointer-events: none; }
+    .founder-card::after { content: ""; position: absolute; right: -2rem; top: -4rem; width: 13rem; height: 13rem; border: 1px dashed rgba(255, 255, 255, .13); border-radius: 50%; pointer-events: none; }
+    .founder-card--coral::before { border-color: rgba(14, 18, 36, .15); }
+    .founder-card--coral::after { border-color: rgba(14, 18, 36, .14); }
+    .founder-card__top { position: relative; z-index: 1; display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 3rem; }
+    .founder-card__badge { display: inline-flex; padding: .4rem .7rem; border: 1px solid rgba(255, 255, 255, .16); border-radius: 999px; background: rgba(255, 255, 255, .1); color: rgba(255, 255, 255, .84); font-size: .64rem; font-weight: 800; line-height: 1.4; letter-spacing: .12em; text-transform: uppercase; }
+    .founder-card--coral .founder-card__badge { border-color: rgba(14, 18, 36, .15); background: rgba(14, 18, 36, .07); color: var(--ink); }
+    .founder-card__monogram { display: grid; place-items: center; width: 5rem; height: 5rem; flex: none; border-radius: 50%; background: var(--mango); color: var(--ink); box-shadow: 0 0 0 6px rgba(255, 194, 71, .17); font-family: var(--font-serif); font-style: italic; font-size: 2.15rem; line-height: 1; letter-spacing: -.04em; }
+    .founder-card--coral .founder-card__monogram { background: var(--ink); color: var(--peach); box-shadow: 0 0 0 6px rgba(14, 18, 36, .12); }
+    .founder-card__body { position: relative; z-index: 1; }
+    .founder-card__role { margin-bottom: .55rem; color: var(--mango); font-size: .72rem; font-weight: 800; line-height: 1.5; letter-spacing: .14em; text-transform: uppercase; }
+    .founder-card--coral .founder-card__role { color: var(--ink); }
+    .founder-card__name { margin-bottom: .85rem; font-family: var(--font-display); font-size: clamp(2rem, 3.4vw, 2.9rem); font-weight: 700; line-height: 1.02; letter-spacing: -.04em; }
+    .founder-card__line { max-width: 31rem; margin-bottom: 1.5rem; color: rgba(255, 255, 255, .74); font-size: 1rem; line-height: 1.74; }
+    .founder-card--coral .founder-card__line { color: rgba(14, 18, 36, .84); }
+    .founder-card__tags { display: flex; flex-wrap: wrap; gap: .45rem; }
+    .founder-card__tags li { padding: .36rem .72rem; border: 1px solid rgba(255, 255, 255, .17); border-radius: 999px; color: rgba(255, 255, 255, .82); font-size: .72rem; font-weight: 700; line-height: 1.5; }
+    .founder-card--coral .founder-card__tags li { border-color: rgba(14, 18, 36, .2); color: var(--ink); }
+
+    /* ============================================================
+       14. TESTIMONIALS
+       ============================================================ */
+    .testimonials { overflow: hidden; background: var(--paper); }
+    .testimonials__blob { width: 30rem; height: 30rem; top: 20%; right: -19rem; background: radial-gradient(circle, rgba(255, 194, 71, .28), rgba(255, 194, 71, 0) 68%); animation: drift-c 19s ease-in-out infinite; }
+    .testimonials .container { position: relative; z-index: 1; }
+    .testimonial-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; align-items: stretch; }
+    .testimonial-card {
+      display: flex; flex-direction: column; padding: clamp(1.6rem, 2.6vw, 2.25rem);
+      border: 1px solid var(--line); border-radius: 1.6rem; background: var(--paper-2);
+      transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+    }
+    .testimonial-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+    .testimonial-card--featured { border-color: transparent; background: var(--ink); color: #fff; }
+    .testimonial-card__mark { display: block; height: 2.2rem; margin-bottom: 1.1rem; color: var(--coral); font-family: var(--font-serif); font-size: 4.6rem; font-style: italic; line-height: .62; }
+    .testimonial-card--featured .testimonial-card__mark { color: var(--mango); }
+    .testimonial-card__stars { display: flex; gap: .16rem; margin-bottom: 1rem; color: #B26A00; }
+    .testimonial-card--featured .testimonial-card__stars { color: var(--mango); }
+    .testimonial-card__stars .icon { width: .98rem; height: .98rem; }
+    .testimonial-card blockquote { flex: 1; margin-bottom: 1.6rem; }
+    .testimonial-card blockquote p { color: #2A2E44; font-size: 1.01rem; font-weight: 500; line-height: 1.78; }
+    .testimonial-card--featured blockquote p { color: rgba(255, 255, 255, .86); }
+    .testimonial-card blockquote .testimonial-card__title { margin-bottom: .5rem; color: var(--ink); font-family: var(--font-display); font-size: 1.08rem; font-weight: 800; line-height: 1.3; letter-spacing: -.02em; }
+    .testimonial-card--featured blockquote .testimonial-card__title { color: #fff; }
+    .testimonial-card__person { display: flex; align-items: center; gap: .8rem; padding-top: 1.15rem; border-top: 1px solid var(--line); }
+    .testimonial-card--featured .testimonial-card__person { border-top-color: rgba(255, 255, 255, .13); }
+    .testimonial-card__avatar { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; flex: none; border-radius: 50%; background: var(--peach); color: var(--coral-700); font-family: var(--font-display); font-size: .82rem; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+    .testimonial-card--featured .testimonial-card__avatar { background: var(--coral); color: var(--ink); }
+    .testimonial-card__name { font-family: var(--font-display); font-size: 1rem; font-weight: 700; line-height: 1.25; letter-spacing: -.02em; }
+    .testimonial-card__role { margin-top: .12rem; color: var(--ink-mute); font-size: .78rem; line-height: 1.5; }
+    .testimonial-card--featured .testimonial-card__role { color: rgba(255, 255, 255, .6); }
+
+    /* ============================================================
+       15. FAQ
+       ============================================================ */
+    .faq { overflow: hidden; background: var(--paper-2); }
+    .faq__blob { width: 28rem; height: 28rem; bottom: -14rem; left: -17rem; background: radial-gradient(circle, rgba(111, 231, 200, .22), rgba(111, 231, 200, 0) 68%); animation: drift-b 21s ease-in-out infinite alternate; }
+    .faq .container { position: relative; z-index: 1; }
+    .faq__grid { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: clamp(2rem, 6vw, 5.5rem); align-items: start; }
+    .faq__intro { position: sticky; top: 7rem; }
+    .faq__intro h2 { margin-bottom: 1.15rem; }
+    .faq__intro h2 .serif { color: var(--coral-600); }
+    .faq__copy { max-width: 28rem; margin-bottom: 1.8rem; color: var(--ink-mute); line-height: 1.78; }
+    .faq__contact { display: flex; flex-wrap: wrap; gap: .7rem; }
+    .faq__contact .btn { min-height: 2.9rem; padding: .75rem 1.25rem; font-size: .86rem; }
+    .faq-list { border-top: 1px solid var(--line); }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-question {
+      display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 1.5rem;
+      padding: 1.45rem 0; border: 0; background: none; text-align: left;
+      color: var(--ink); font-family: var(--font-display); font-size: clamp(1.05rem, 1.5vw, 1.22rem);
+      font-weight: 600; line-height: 1.36; letter-spacing: -.02em; transition: color .2s;
+    }
+    .faq-question:hover { color: var(--coral-700); }
+    .faq-icon { position: relative; width: 2.2rem; height: 2.2rem; flex: none; border: 1px solid var(--line); border-radius: 50%; transition: background-color .3s var(--ease), border-color .3s var(--ease), transform .3s var(--ease); }
+    .faq-icon::before, .faq-icon::after { content: ""; position: absolute; top: 50%; left: 50%; width: .78rem; height: 2px; border-radius: 2px; background: var(--ink); transform: translate(-50%, -50%); transition: transform .3s var(--ease), background-color .3s; }
+    .faq-icon::after { transform: translate(-50%, -50%) rotate(90deg); }
+    .faq-item.is-open .faq-icon { border-color: var(--coral); background: var(--coral); transform: rotate(180deg); }
+    .faq-item.is-open .faq-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
+    .faq-answer { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .38s var(--ease); }
+    .faq-item.is-open .faq-answer { grid-template-rows: 1fr; }
+    .faq-answer__inner { overflow: hidden; }
+    .faq-answer p { max-width: 44rem; padding: 0 3.25rem 1.5rem 0; color: var(--ink-mute); font-size: .95rem; line-height: 1.8; }
+
+    /* ============================================================
+       16. CONTACT
+       ============================================================ */
+    .contact { overflow: hidden; background: var(--ink); color: #fff; }
+    .contact__blob-1 { width: 36rem; height: 36rem; top: -14rem; left: -16rem; background: radial-gradient(circle, rgba(255, 90, 54, .36), rgba(255, 90, 54, 0) 68%); animation: drift-a 20s ease-in-out infinite alternate; }
+    .contact__blob-2 { width: 32rem; height: 32rem; bottom: -16rem; right: -12rem; background: radial-gradient(circle, rgba(111, 231, 200, .18), rgba(111, 231, 200, 0) 68%); animation: drift-b 24s ease-in-out infinite alternate; }
+    .contact .container { position: relative; z-index: 1; }
+    .contact :focus-visible { outline-color: var(--mango); }
+    .contact__grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2.2rem, 5vw, 5rem); align-items: start; }
+    .contact__intro { padding-top: .4rem; }
+    .contact__intro h2 { margin-bottom: 1.25rem; color: #fff; }
+    .contact__intro h2 .serif { color: var(--mango); }
+    .contact__lead { max-width: 33rem; margin-bottom: 2rem; color: rgba(255, 255, 255, .72); font-size: 1.02rem; line-height: 1.8; }
+    .contact__list { display: grid; gap: .65rem; max-width: 31rem; }
+    .contact-card {
+      display: flex; align-items: center; gap: .9rem; padding: .82rem 1rem;
+      border: 1px solid rgba(255, 255, 255, .11); border-radius: 1rem; background: rgba(255, 255, 255, .045);
+      transition: transform .25s var(--ease), background-color .25s var(--ease), border-color .25s var(--ease);
+    }
+    a.contact-card:hover { transform: translateX(4px); border-color: rgba(255, 194, 71, .45); background: rgba(255, 255, 255, .09); }
+    .contact-card__icon { display: grid; place-items: center; width: 2.7rem; height: 2.7rem; flex: none; border-radius: .85rem; background: rgba(255, 255, 255, .08); color: var(--mango); transition: background-color .25s, color .25s; }
+    a.contact-card:hover .contact-card__icon { background: var(--coral); color: var(--ink); }
+    .contact-card__body { min-width: 0; }
+    .contact-card small { display: block; margin-bottom: .15rem; color: rgba(255, 255, 255, .52); font-size: .65rem; font-weight: 800; line-height: 1.35; letter-spacing: .12em; text-transform: uppercase; }
+    .contact-card__value { display: block; color: #fff; font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; line-height: 1.38; letter-spacing: -.02em; overflow-wrap: anywhere; }
+    .contact__hours { display: flex; align-items: center; gap: .5rem; margin-top: 1.25rem; color: rgba(255, 255, 255, .58); font-size: .8rem; line-height: 1.6; }
+    .contact__hours .icon { width: 1rem; height: 1rem; color: var(--mint); }
+    .contact__map { max-width: 31rem; margin-top: 1.6rem; border: 1px solid rgba(255, 255, 255, .11); border-radius: 1.25rem; background: rgba(255, 255, 255, .045); overflow: hidden; }
+    .contact__map iframe { display: block; width: 100%; height: clamp(13rem, 30vw, 16rem); border: 0; }
+    .contact__map-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem 1rem; padding: .75rem 1rem; }
+    .contact__map-foot span { display: inline-flex; align-items: center; gap: .4rem; color: rgba(255, 255, 255, .62); font-size: .78rem; line-height: 1.5; }
+    .contact__map-foot span .icon { width: .95rem; height: .95rem; color: var(--mango); }
+    .contact__map-link { display: inline-flex; align-items: center; gap: .35rem; color: var(--mango); font-size: .8rem; font-weight: 800; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+    .contact__map-link .icon { width: .95rem; height: .95rem; }
+    .contact__map-link:hover { color: #fff; }
+    .contact__social { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin-top: 1.35rem; }
+    .contact__social-label { margin-right: .25rem; color: rgba(255, 255, 255, .52); font-size: .65rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .contact__social a { display: inline-flex; align-items: center; gap: .45rem; padding: .5rem .85rem; border: 1px solid rgba(255, 255, 255, .14); border-radius: 999px; background: rgba(255, 255, 255, .045); color: #fff; font-size: .8rem; font-weight: 700; line-height: 1.3; transition: background-color .25s, border-color .25s, color .25s; }
+    .contact__social a:hover { border-color: var(--mango); background: var(--mango); color: var(--ink); }
+    .contact__social .icon { width: 1rem; height: 1rem; }
+
+    .contact__form-wrap { position: relative; }
+    .contact__form-wrap::before { content: ""; position: absolute; top: 1.1rem; left: 1.1rem; right: -.9rem; bottom: -.9rem; border-radius: 1.9rem; background: linear-gradient(135deg, var(--coral) 0%, #FF8A5B 48%, var(--mango) 100%); }
+    .contact-form { position: relative; z-index: 1; padding: clamp(1.5rem, 3.2vw, 2.75rem); border-radius: 1.75rem; background: var(--paper-2); color: var(--ink); box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .7); }
+    .form-head { margin-bottom: 1.5rem; }
+    .form-head h3 { margin-bottom: .4rem; font-size: clamp(1.5rem, 2.2vw, 1.9rem); font-weight: 700; line-height: 1.1; letter-spacing: -.035em; }
+    .form-head p { color: var(--ink-mute); font-size: .82rem; line-height: 1.6; }
+    .form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1rem; }
+    .field { margin-bottom: 1rem; }
+    .field label { display: block; margin-bottom: .42rem; color: #262A42; font-size: .8rem; font-weight: 800; line-height: 1.5; letter-spacing: .01em; }
+    .field label span { color: var(--coral-700); }
+    .field input, .field select, .field textarea {
+      width: 100%; padding: .86rem 1rem;
+      border: 1.5px solid #DCD6CB; border-radius: .8rem; background: #fff; color: var(--ink);
+      font-family: var(--font-body); font-size: .94rem; line-height: 1.5;
+      transition: border-color .2s, box-shadow .2s, background-color .2s;
+    }
+    .field input::placeholder, .field textarea::placeholder { color: #858999; opacity: 1; }
+    .field input:hover, .field select:hover, .field textarea:hover { border-color: #C6BFB2; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--coral-600); box-shadow: 0 0 0 4px rgba(255, 90, 54, .15); }
+    .field select {
+      appearance: none; -webkit-appearance: none; padding-right: 2.6rem; cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E1224' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 1rem center; background-size: 14px;
+    }
+    .field textarea { min-height: 7.5rem; resize: vertical; }
+    .field.has-error input, .field.has-error select, .field.has-error textarea { border-color: #B42318; box-shadow: 0 0 0 4px rgba(180, 35, 24, .1); }
+    .field__error { margin: 0; color: #B42318; font-size: .76rem; font-weight: 600; line-height: 1.45; }
+    .field__error:not(:empty) { margin-top: .36rem; }
+    .field__meta { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+    .field__count { margin-top: .36rem; color: var(--ink-mute); font-size: .72rem; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .contact-form .btn { margin-top: .3rem; min-height: 3.3rem; }
+    .form-status { display: flex; align-items: flex-start; gap: .65rem; margin-top: 1rem; padding: .9rem 1rem; border-radius: .9rem; font-size: .86rem; font-weight: 600; line-height: 1.62; }
+    .form-status .icon { width: 1.15rem; height: 1.15rem; margin-top: .2rem; }
+    .form-status.is-success { border: 1px solid #9ADCC4; background: #E9F9F2; color: #0E4F3C; }
+    .form-status.is-error { border: 1px solid #F4B6AA; background: #FFF1EE; color: #8A2417; }
+    .form-privacy { display: flex; align-items: flex-start; gap: .5rem; margin-top: 1rem; color: var(--ink-mute); font-size: .74rem; line-height: 1.62; }
+    .form-privacy .icon { width: .95rem; height: .95rem; margin-top: .2rem; color: var(--coral-700); }
+
+    /* ============================================================
+       17. FOOTER + BACK TO TOP
+       ============================================================ */
+    .site-footer { position: relative; overflow: hidden; padding: clamp(3.5rem, 6vw, 5rem) 0 1.5rem; background: #090D1C; color: #fff; border-top: 1px solid rgba(255, 255, 255, .08); }
+    .site-footer :focus-visible { outline-color: var(--mango); }
+    .footer__top { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, .7fr) minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(1.75rem, 4vw, 3.5rem); padding-bottom: clamp(2.5rem, 5vw, 3.75rem); }
+    .footer__brand .logo { margin-bottom: 1.15rem; }
+    .footer__brand > p { max-width: 23rem; color: rgba(255, 255, 255, .62); font-size: .9rem; line-height: 1.78; }
+    .footer__brand .footer__tag { margin-top: 1rem; color: rgba(255, 255, 255, .86); font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; letter-spacing: -.02em; line-height: 1.5; }
+    .footer__tag .serif { color: var(--mango); font-size: 1.2em; }
+    .footer__social { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 1.35rem; }
+    .footer__social a { display: grid; place-items: center; width: 2.55rem; height: 2.55rem; border: 1px solid rgba(255, 255, 255, .14); border-radius: 50%; color: rgba(255, 255, 255, .82); transition: background-color .25s, border-color .25s, color .25s, transform .25s var(--ease); }
+    .footer__social a:hover { border-color: var(--mango); background: var(--mango); color: var(--ink); transform: translateY(-2px); }
+    .footer__social .icon { width: 1.15rem; height: 1.15rem; }
+    .footer__col h3 { margin-bottom: 1.05rem; color: var(--mango); font-family: var(--font-body); font-size: .7rem; font-weight: 800; line-height: 1.5; letter-spacing: .15em; text-transform: uppercase; }
+    .footer__col ul { display: grid; gap: .55rem; }
+    .footer__col a, .footer__col address { color: rgba(255, 255, 255, .66); font-size: .88rem; line-height: 1.65; transition: color .2s; }
+    .footer__col a:hover { color: var(--mango); }
+    .footer__contact li { display: flex; align-items: flex-start; gap: .5rem; }
+    .footer__contact .icon { width: .95rem; height: .95rem; margin-top: .32rem; color: var(--coral); }
+    .footer__bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-top: 1.4rem; border-top: 1px solid rgba(255, 255, 255, .09); color: rgba(255, 255, 255, .45); font-size: .78rem; line-height: 1.7; }
+
+    .back-to-top {
+      position: fixed; right: clamp(1rem, 2.5vw, 1.75rem); bottom: clamp(1rem, 2.5vw, 1.75rem); z-index: 90;
+      display: grid; place-items: center; width: 3rem; height: 3rem; padding: 0;
+      border: 0; border-radius: 50%; background: var(--coral); color: var(--ink);
+      box-shadow: 0 16px 34px -14px rgba(0, 0, 0, .6);
+      opacity: 0; visibility: hidden; transform: translateY(12px);
+      transition: opacity .3s var(--ease), transform .3s var(--ease), background-color .25s, visibility .3s;
+    }
+    .back-to-top.is-visible { opacity: 1; visibility: visible; transform: translateY(0); }
+    /* Hidden while the contact form is on screen so it never covers the submit button. */
+    .back-to-top.is-suppressed, .back-to-top.is-suppressed-footer { opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(12px); }
+    .back-to-top:hover { background: var(--mango); transform: translateY(-3px); }
+    .back-to-top .icon { width: 1.15rem; height: 1.15rem; transform: rotate(180deg); }
+    .back-to-top:focus-visible { outline-color: var(--ink); box-shadow: 0 0 0 5px var(--mango); }
+
+    /* ============================================================
+       18. RESPONSIVE BREAKPOINTS
+       ============================================================ */
+    @media (max-width: 1099px) {
+      .hero__inner { grid-template-columns: 1fr; }
+      .hero__content { max-width: 49rem; }
+      .hero__scroll { display: none; }
+      /* Floating glass cards: centered under the hero copy on tablets and phones. */
+      .hero__visual {
+        justify-self: center; max-width: 30rem; min-height: 0;
+        margin-top: clamp(1.5rem, 4vw, 2.75rem); padding: 3rem 2.25rem;
+      }
+      .hero__orbit { width: min(25rem, 100%); height: auto; aspect-ratio: 1; }
+      .float-chip--seo { top: 0; right: 0; }
+      .float-chip--ads { bottom: 0; right: 0; }
+      .float-chip--apps { top: 52%; left: 0; }
+    }
+    @media (max-width: 979px) {
+      html { scroll-padding-top: 82px; }
+      .nav__links, .nav__cta { display: none; }
+      .nav-toggle { display: inline-flex; }
+      .site-header { padding: .8rem 0; }
+      .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .service-card, .service-card:nth-child(n+5) { grid-column: auto; }
+      .mobile-menu {
+        display: block; position: absolute; top: 100%; left: 0; right: 0;
+        height: calc(100vh - 69px); height: calc(100dvh - 69px); overflow-y: auto;
+        padding: .35rem var(--gutter) 2rem;
+        background: #080C1A;
+        box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .85);
+      }
+      .mobile-nav { display: flex; flex-direction: column; }
+      .mobile-nav__link { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem .2rem; border-bottom: 1px solid rgba(255, 255, 255, .09); color: #fff; font-family: var(--font-display); font-size: 1.28rem; font-weight: 600; line-height: 1.3; letter-spacing: -.02em; }
+      .mobile-nav__link .icon { width: 1.05rem; height: 1.05rem; color: var(--coral); }
+      .mobile-nav__link:hover { color: var(--mango); }
+      .mobile-nav .btn { margin-top: 1.2rem; }
+      .mobile-menu__contact { display: flex; flex-direction: column; gap: .35rem; margin-top: 1.1rem; color: rgba(255, 255, 255, .68); font-size: .86rem; line-height: 1.6; }
+      .mobile-menu__contact a:hover { color: var(--mango); }
+    }
+    @media (min-width: 980px) {
+      .mobile-menu { display: none !important; }
+    }
+    @media (max-width: 1020px) {
+      .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .testimonial-grid { grid-template-columns: 1fr; max-width: 44rem; margin-inline: auto; }
+      .testimonial-card { min-height: 0; }
+    }
+    @media (max-width: 900px) {
+      .section-head { grid-template-columns: 1fr; gap: 1.2rem; align-items: start; }
+      .section-head__copy { justify-self: start; padding-bottom: 0; }
+      .why-grid { grid-template-columns: 1fr; }
+      .why-card { display: flex; flex-direction: column; }
+      .process__head { flex-direction: column; align-items: flex-start; gap: .9rem; }
+      .process-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.6rem; }
+      .process-step__top::after { display: none; }
+      .stats__intro { grid-template-columns: 1fr; gap: 1rem; align-items: start; }
+      .stats__copy { justify-self: start; padding-bottom: 0; }
+      .stats__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.1rem 1.25rem; }
+      .stat + .stat { padding-left: 1.25rem; }
+      .stat:nth-child(3) { padding-left: 0; border-left: 0; }
+      .stat__label { font-size: .88rem; }
+      .founder-grid { grid-template-columns: 1fr; }
+      .founder-card { min-height: 0; }
+      .founder-card__top { margin-bottom: 2.25rem; }
+      .faq__grid { grid-template-columns: 1fr; gap: 2.2rem; }
+      .faq__intro { position: static; }
+      .contact__grid { grid-template-columns: 1fr; }
+      .contact__intro { max-width: 38rem; padding-top: 0; }
+      .contact__form-wrap { max-width: 40rem; }
+      .footer__top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer__brand { grid-column: 1 / -1; }
+    }
+    @media (max-width: 767px) {
+      .hero {
+        padding: 7.6rem 0 4.5rem;
+        background: var(--ink);
+      }
+      .hero__overlay { background: linear-gradient(180deg, rgba(7, 10, 22, .9) 0%, rgba(7, 10, 22, .84) 44%, rgba(7, 10, 22, .96) 100%); }
+      .hero__title { font-size: clamp(2.7rem, 11.5vw, 4.2rem); }
+      .hero__badge { font-size: .68rem; letter-spacing: .08em; }
+      /* Phones: the growth card comes first, then the three chips wrap below it. */
+      .hero__visual { flex-wrap: wrap; gap: .7rem .6rem; max-width: 23rem; margin-top: 1.9rem; padding: 0; }
+      .hero__orbit { display: none; }
+      .growth-card { flex: 0 0 100%; width: 100%; max-width: 21.5rem; padding: 1.2rem 1.25rem 1.1rem; --rot: 1.5deg; }
+      .growth-card__label { margin-top: .9rem; }
+      .growth-card__value strong { font-size: 2.75rem; }
+      .growth-card__chart { margin-top: .85rem; padding: .65rem .65rem .4rem; }
+      .growth-card__foot { margin-top: .75rem; }
+      .float-chip { position: static; --rot: 0deg; gap: .55rem; padding: .55rem .85rem .55rem .55rem; border-radius: 1rem; }
+      .float-chip__icon { width: 2rem; height: 2rem; border-radius: .65rem; }
+      .float-chip__icon .icon { width: 1.05rem; height: 1.05rem; }
+      .float-chip strong { font-size: .86rem; }
+      .float-chip small { font-size: .6rem; }
+      .stats__intro { grid-template-columns: 1fr; gap: 1rem; align-items: start; }
+      .stats__copy { justify-self: start; padding-bottom: 0; }
+      .stats__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.1rem 1.25rem; }
+      .stat + .stat { padding-left: 1.25rem; }
+      .stat:nth-child(3) { padding-left: 0; border-left: 0; }
+      .stat__label { font-size: .85rem; }
+      .capabilities { flex-direction: column; gap: .65rem; padding: 1rem; }
+      .capabilities__label { padding-top: 0; }
+      .services-grid { gap: .9rem; }
+      .service-card { min-height: 0; padding: 1.35rem; }
+      .service-card::before { left: 1.35rem; right: 1.35rem; }
+      .service-card__arrow { display: none; }
+      .platforms__head { margin-bottom: 1.5rem; }
+      .platforms__row + .platforms__row { margin-top: .7rem; }
+      .platforms__group { gap: .7rem; padding-right: .7rem; }
+      .platform-tile { gap: .65rem; padding: .45rem .9rem .45rem .45rem; border-radius: 1rem; }
+      .platform-tile__icon { width: 2.4rem; height: 2.4rem; border-radius: .75rem; }
+      .platform-tile__logo { width: 1.35rem; height: 1.35rem; }
+      .platform-tile__logo--wide { width: 1.7rem; height: 1.35rem; }
+      .platform-tile__name { font-size: .92rem; }
+      .work__footnote { text-align: left; }
+      .faq-answer p { padding-right: 1rem; }
+      .contact__form-wrap::before { top: .8rem; left: .8rem; right: -.55rem; bottom: -.55rem; border-radius: 1.6rem; }
+      .back-to-top { right: .9rem; bottom: .9rem; width: 2.65rem; height: 2.65rem; }
+    }
+    @media (max-width: 620px) {
+      .hero__actions { flex-direction: column; align-items: stretch; }
+      .hero__actions .btn { width: 100%; }
+      .hero__proof { flex-direction: column; gap: .5rem; }
+      .work-grid { grid-template-columns: 1fr; }
+      .process-steps { grid-template-columns: 1fr; row-gap: 2.25rem; }
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+      .footer__top { grid-template-columns: 1fr; gap: 2rem; }
+      .footer__brand { grid-column: auto; }
+      .footer__bottom { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 560px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .service-card, .service-card:nth-child(n+5) { grid-column: auto; }
+      .service-card__top { margin-bottom: 1.15rem; }
+      .stats__panel { padding: 1.6rem 1.3rem 1.9rem; }
+      .stats__grid { gap: 1.8rem 1rem; }
+      .stat + .stat { padding-left: 1rem; }
+      .stat__label { font-size: .8rem; align-items: flex-start; }
+      .stat__label::before { margin-top: .42rem; }
+      .founder-card { padding: 1.5rem; border-radius: 1.5rem; }
+      .founder-card__monogram { width: 4.2rem; height: 4.2rem; font-size: 1.85rem; }
+      .founder-card__line { font-size: .95rem; }
+      .contact-form { padding: 1.35rem 1.1rem 1.5rem; border-radius: 1.5rem; }
+      .contact__form-wrap::before { border-radius: 1.5rem; }
+      .faq__contact { flex-direction: column; align-items: stretch; }
+      .faq__contact .btn { width: 100%; }
+      .logo__name { font-size: 1.16rem; }
+      .logo__mark { width: 2.5rem; height: 2.5rem; font-size: 1rem; }
+    }
+    @media (max-width: 370px) {
+      .logo__tag { letter-spacing: .13em; font-size: .52rem; }
+      .hero__title { font-size: 2.55rem; }
+      .hero__badge { font-size: .63rem; padding-right: .7rem; }
+      .stats__grid { grid-template-columns: 1fr; }
+      .stat + .stat { padding-left: 0; padding-top: 1.4rem; border-left: 0; border-top: 1px solid rgba(255, 255, 255, .13); }
+    }
+
+    /* Accessible motion preferences: stop all decorative motion. */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+      .js .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .marquee__track { animation: none; flex-wrap: wrap; width: auto; justify-content: center; }
+      .marquee__group { flex-wrap: wrap; justify-content: center; row-gap: .4rem; padding: 0 1rem; }
+      .marquee__group[aria-hidden="true"] { display: none; }
+      .hero__scroll-line::after, .growth-card, .float-chip, .blob { animation: none !important; }
+      .marquee__item .icon { display: none; }
+      .platforms__viewport { -webkit-mask-image: none; mask-image: none; }
+      .platforms__row { animation: none; flex-wrap: wrap; width: auto; justify-content: center; }
+      .platforms__row + .platforms__row { margin-top: 0; }
+      .platforms__group { flex: 1 1 100%; width: 100%; min-width: 0; flex-wrap: wrap; justify-content: center; row-gap: .7rem; padding: 0 1rem; }
+      .platforms__group[aria-hidden="true"] { display: none; }
+      .platform-tile:hover { transform: none; }
+    }
+  </style>
+
+  <!-- Structured data for search engines. Update the url if your domain differs. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "SocialPress Media Solutions",
+    "description": "Digital agency in Makrana, Rajasthan offering web development, WordPress and Shopify websites, Node.js web apps, SEO, Google Ads and Meta Ads.",
+    "url": "https://socialpress.in/",
+    "telephone": ["+91-92521-45887", "+91-93529-79250"],
+    "email": "contact@socialpress.in",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Makrana",
+      "addressRegion": "Rajasthan",
+      "postalCode": "341505",
+      "addressCountry": "IN"
+    },
+    "areaServed": "India",
+    "founder": [
+      { "@type": "Person", "name": "Suresh Kumar", "jobTitle": "Co-founder, Web & Technology" },
+      { "@type": "Person", "name": "Sikander Rander", "jobTitle": "Co-founder, Marketing & Growth" }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/blogdude.in/",
+      "https://www.instagram.com/marblewala.in/",
+      "https://www.linkedin.com/in/srander/"
+    ],
+    "knowsAbout": ["Web Development", "SEO", "Digital Marketing", "Web Apps", "WordPress", "Shopify", "WooCommerce", "Node.js", "Google Ads", "Meta Ads", "PPC"]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============================================================
+       SVG ICON SPRITE
+       ============================================================ -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 6.8"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M21.5 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 4.2 2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.6 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1Z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2.8c.6 5 3.4 7.8 8.2 8.2-4.8.6-7.6 3.4-8.2 8.4-.6-5-3.4-7.8-8.2-8.4 4.8-.4 7.6-3.2 8.2-8.2Z"/></symbol>
+    <symbol id="icon-web" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13.5" rx="2.5"/><path d="M2.5 8.8h19M8 20.5h8M12 17.5v3"/></symbol>
+    <symbol id="icon-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 9v12"/></symbol>
+    <symbol id="icon-node" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.3"/><circle cx="19" cy="6" r="2.3"/><circle cx="12" cy="18" r="2.3"/><path d="M7.3 6h9.4M6.1 8.1l4.8 7.8M17.9 8.1l-4.8 7.8"/></symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5.5 8h13l1 12.5h-15L5.5 8Z"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9"/></symbol>
+    <symbol id="icon-cart" viewBox="0 0 24 24"><path d="M2.5 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8a2 2 0 0 0 2-1.6L20.7 8H5.6"/><circle cx="10" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></symbol>
+    <symbol id="icon-app" viewBox="0 0 24 24"><rect x="6" y="2.2" width="12" height="19.6" rx="3"/><path d="M10 5.4h4"/><rect x="8.8" y="9" width="2.4" height="2.4" rx=".6"/><rect x="12.8" y="9" width="2.4" height="2.4" rx=".6"/><rect x="8.8" y="13" width="2.4" height="2.4" rx=".6"/><rect x="12.8" y="13" width="2.4" height="2.4" rx=".6"/><path d="M10.5 19h3"/></symbol>
+    <symbol id="icon-seo" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M7.9 12.2l1.8-2.3 1.9 1.8 2.4-3.4"/></symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-search-plus" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m20.5 20.5-5-5M10.5 7.5v6M7.5 10.5h6"/></symbol>
+    <symbol id="icon-meta" viewBox="0 0 24 24"><path d="M18.2 7.5c-2.8 0-4.3 2-6.2 4.5s-3.4 4.5-6.2 4.5a4.5 4.5 0 0 1 0-9c2.8 0 4.3 2 6.2 4.5s3.4 4.5 6.2 4.5a4.5 4.5 0 0 0 0-9Z"/></symbol>
+    <symbol id="icon-bolt" viewBox="0 0 24 24"><path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12l1-8Z"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l2-3.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.3 11.5h.01M12 11.5h.01M15.7 11.5h.01"/></symbol>
+    <symbol id="icon-chart" viewBox="0 0 24 24"><path d="M3.5 20.5h17M6.5 20.5v-6M11 20.5V9M15.5 20.5v-4M20 20.5V4.5"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M14.5 8.5V6.9c0-.8.5-1.4 1.5-1.4h1.5V2.7h-2.4c-2.5 0-3.9 1.7-3.9 4.1v1.7H8.5v2.9h2.7V21h3.3v-9.6h2.3l.5-2.9h-2.8Z"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.6V17M8 7.3v.1M12 17v-3.6a2.4 2.4 0 0 1 4.8 0V17M12 10.5V17"/></symbol>
+
+    <!-- Platform logos for the technical platforms slider (Simple Icons, Fontisto, Font Awesome Free). -->
+    <symbol id="logo-wordpress" viewBox="0 0 24 24"><path d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"/></symbol>
+    <symbol id="logo-woocommerce" viewBox="0 0 24 24"><path d="M.754 9.58a.754.754 0 00-.754.758v2.525c0 .42.339.758.758.758h3.135l1.431.799-.326-.799h2.373a.757.757 0 00.758-.758v-2.525a.757.757 0 00-.758-.758H.754zm2.709.445h.03c.065.001.124.023.179.067a.26.26 0 01.103.19.29.29 0 01-.033.16c-.13.239-.236.64-.322 1.199-.083.541-.114.965-.094 1.267a.392.392 0 01-.039.219.213.213 0 01-.176.12c-.086.006-.177-.034-.263-.124-.31-.316-.555-.788-.735-1.416-.216.425-.375.744-.478.957-.196.376-.363.568-.502.578-.09.007-.166-.069-.233-.228-.17-.436-.352-1.277-.548-2.524a.297.297 0 01.054-.222c.047-.064.116-.095.21-.102.169-.013.265.065.288.238.103.695.217 1.284.336 1.766l.727-1.387c.066-.126.15-.192.25-.199.146-.01.237.083.273.28.083.441.188.817.315 1.136.086-.844.233-1.453.44-1.828a.255.255 0 01.218-.147zm1.293.36c.056 0 .116.006.18.02.232.05.411.177.53.386.107.18.161.395.161.654 0 .343-.087.654-.26.94-.2.332-.459.5-.781.5a.88.88 0 01-.18-.022.763.763 0 01-.531-.384 1.287 1.287 0 01-.158-.659c0-.342.085-.655.258-.937.202-.333.462-.498.78-.498zm2.084 0c.056 0 .116.006.18.02.236.05.411.177.53.386.107.18.16.395.16.654 0 .343-.086.654-.259.94-.2.332-.459.5-.781.5a.88.88 0 01-.18-.022.763.763 0 01-.531-.384 1.287 1.287 0 01-.16-.659c0-.342.087-.655.26-.937.202-.333.462-.498.78-.498zm4.437.047c-.305 0-.546.102-.718.304-.173.203-.256.49-.256.856 0 .395.086.697.256.906.17.21.418.316.744.316.315 0 .559-.107.728-.316.17-.21.256-.504.256-.883s-.087-.673-.26-.879c-.176-.202-.424-.304-.75-.304zm-1.466.002a1.13 1.13 0 00-.84.326c-.223.22-.332.499-.332.838 0 .362.108.658.328.88.22.223.505.336.861.336.103 0 .22-.016.346-.052v-.54c-.117.034-.216.051-.303.051a.545.545 0 01-.422-.177c-.106-.12-.16-.278-.16-.48 0-.19.053-.348.156-.468a.498.498 0 01.397-.181c.103 0 .212.015.332.049v-.537a1.394 1.394 0 00-.363-.045zm12.414 0a1.135 1.135 0 00-.84.326c-.223.22-.332.499-.332.838 0 .362.108.658.328.88.22.223.506.336.861.336.103 0 .22-.016.346-.052v-.54c-.116.034-.216.051-.303.051a.545.545 0 01-.422-.177c-.106-.12-.16-.278-.16-.48 0-.19.053-.348.156-.468a.498.498 0 01.397-.181c.103 0 .212.015.332.049v-.537a1.394 1.394 0 00-.363-.045zm-9.598.06l-.29 2.264h.579l.156-1.559.395 1.559h.412l.379-1.555.164 1.555h.603l-.304-2.264h-.791l-.12.508c-.03.13-.06.264-.087.4l-.067.352a29.97 29.97 0 00-.258-1.26h-.771zm2.768 0l-.29 2.264h.579l.156-1.559.396 1.559h.412l.375-1.555.165 1.555h.603l-.305-2.264h-.789l-.119.508c-.03.13-.06.264-.086.4l-.066.352c-.063-.352-.15-.771-.26-1.26h-.771zm3.988 0v2.264h.611v-1.031h.012l.494 1.03h.645l-.489-1.019a.61.61 0 00.37-.552.598.598 0 00-.25-.506c-.167-.123-.394-.186-.68-.186h-.713zm3.377 0v2.264H24v-.483h-.63v-.414h.54v-.468h-.54v-.416h.626v-.483H22.76zm-4.793.004v2.264h1.24v-.483h-.627v-.416h.541v-.468h-.54v-.415h.622v-.482h-1.236zm2.025.432c.146.003.25.025.313.072.063.046.091.12.091.227 0 .156-.135.236-.404.24v-.54zm-15.22.011c-.104 0-.205.069-.301.211a1.078 1.078 0 00-.2.639c0 .096.02.2.06.303.049.13.117.198.196.215.083.016.173-.02.27-.106.123-.11.205-.273.252-.492.016-.077.023-.16.023-.246 0-.097-.02-.2-.06-.303-.05-.13-.116-.198-.196-.215a.246.246 0 00-.045-.006zm2.083 0c-.103 0-.204.069-.3.211a1.078 1.078 0 00-.2.639c0 .096.02.2.06.303.049.13.117.198.196.215.083.016.173-.02.27-.106.123-.11.205-.273.252-.492.013-.077.023-.16.023-.246 0-.097-.02-.2-.06-.303-.05-.13-.116-.198-.196-.215a.246.246 0 00-.045-.006zm4.428.006c.233 0 .354.218.354.66-.004.273-.038.46-.098.553a.293.293 0 01-.262.139.266.266 0 01-.242-.139c-.056-.093-.084-.28-.084-.562 0-.436.11-.65.332-.65Z"/></symbol>
+    <symbol id="logo-shopify" viewBox="0 0 24 24"><path d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z"/></symbol>
+    <symbol id="logo-googleads" viewBox="0 0 24 24"><path d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></symbol>
+    <symbol id="logo-payu" viewBox="0 0 36 24"><path d="M33.6 24H2.4A2.4 2.4 0 0 1 0 21.6V2.4A2.4 2.4 0 0 1 2.4 0h31.2A2.4 2.4 0 0 1 36 2.4v19.2a2.4 2.4 0 0 1-2.4 2.4m-15.159-6.408c-.33 1.04-.672 1.55-1.72 1.658c-.209.018-.344.047-.42.148a.48.48 0 0 0-.031.394l-.001-.003l.028.127c.062.294.166.48.497.48q.052.001.112-.006c1.536-.1 2.358-.926 2.84-2.854l1.642-6.576a.54.54 0 0 0-.029-.456l.001.003a.54.54 0 0 0-.435-.128h.003h-.129a.583.583 0 0 0-.688.54v.002l-1.185 4.927c-.149.606-.356.72-.711.72c-.436 0-.61-.104-.784-.72l-1.342-4.927a.6.6 0 0 0-.706-.538l.004-.001h-.114a.53.53 0 0 0-.432.131a.53.53 0 0 0-.012.46l-.001-.003l1.36 4.97c.254.951.56 1.739 1.687 1.739h.031q.288 0 .549-.084l-.013.004zm-6.938-4.32c-2.05 0-3.005.692-3.005 2.177c0 1.44.986 2.233 2.776 2.233c2.127 0 3.076-.724 3.076-2.348v-2.829c0-1.57-1.011-2.334-3.09-2.334h-.072a8 8 0 0 0-1.527.151l.049-.008c-.361.08-.512.176-.512.577v.114a.63.63 0 0 0 .074.346l-.002-.003a.31.31 0 0 0 .257.135l.023-.001h-.001a1 1 0 0 0 .225-.034l-.006.002c.46-.098.988-.154 1.529-.154h.021h-.001c1.264 0 1.78.35 1.78 1.209v.766zm12.005-5.178c-.855 0-1.213.132-1.213.95v4.983a3.7 3.7 0 0 0 .539 2.044l-.009-.016c.677 1.062 2 1.624 3.84 1.624s3.175-.56 3.852-1.624a3.67 3.67 0 0 0 .529-2.033v.006v-3.84h.995a.386.386 0 0 0 .386-.386V7.821a.386.386 0 0 0-.386-.386h-1.957a.387.387 0 0 0-.386.387v.273h-.142c-.855 0-1.213.132-1.213.95v4.983a1.37 1.37 0 0 1-.194.782l.004-.006c-.24.367-.709.539-1.481.541s-1.242-.174-1.481-.541a1.4 1.4 0 0 1-.192-.709l.002-.07v.003V9.04c0-.818-.358-.95-1.212-.95zm-20.274 0c-1.13-.003-1.634.501-1.634 1.63v7.255c0 .437.14.577.577.577h.143c.437 0 .577-.14.577-.577V14.16h2.45c2.176 0 3.19-.96 3.19-3.034S7.52 8.091 5.347 8.091zM32.72 5.39a.287.287 0 0 0-.287.286v1.472c0 .158.129.287.287.287h1.454a.286.286 0 0 0 .286-.286V5.68a.29.29 0 0 0-.287-.287zM31.245 4a.195.195 0 0 0-.195.195v.999c0 .108.087.195.194.195h.987a.195.195 0 0 0 .195-.195v-.999A.194.194 0 0 0 32.232 4zM11.259 16.57c-1.015 0-1.508-.367-1.508-1.12c0-.83.495-1.153 1.766-1.153h1.58v.995c-.001.808-.298 1.278-1.838 1.278m-5.912-3.623H2.896V9.896c0-.423.16-.58.58-.58h1.871c1.2 0 1.894.296 1.894 1.809c0 1.182-.302 1.822-1.894 1.822"/></symbol>
+    <symbol id="logo-canva" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zM6.962 7.68c.754 0 1.337.549 1.405 1.2.069.583-.171 1.097-.822 1.406-.343.171-.48.172-.549.069-.034-.069 0-.137.069-.206.617-.514.617-.926.548-1.508-.034-.378-.308-.618-.583-.618-1.2 0-2.914 2.674-2.674 4.629.103.754.549 1.646 1.509 1.646.308 0 .65-.103.96-.24.5-.264.799-.47 1.097-.8-.073-.885.704-2.046 1.851-2.046.515 0 .926.205.96.583.068.514-.377.582-.514.582s-.378-.034-.378-.17c-.034-.138.309-.07.275-.378-.035-.206-.24-.274-.446-.274-.72 0-1.131.994-1.029 1.611.035.275.172.549.447.549.205 0 .514-.31.617-.755.068-.308.343-.514.583-.514.102 0 .17.034.205.171v.138c-.034.137-.137.548-.102.651 0 .069.034.171.17.171.092 0 .436-.18.777-.459.117-.59.253-1.298.253-1.357.034-.24.137-.48.617-.48.103 0 .171.034.205.171v.138l-.136.617c.445-.583 1.097-.994 1.508-.994.172 0 .309.102.309.274 0 .103 0 .274-.069.446-.137.377-.309.96-.412 1.474 0 .137.035.274.207.274.171 0 .685-.206 1.096-.754l.007-.004c-.002-.068-.007-.134-.007-.202 0-.411.035-.754.104-.994.068-.274.411-.514.617-.514.103 0 .205.069.205.171 0 .035 0 .103-.034.137-.137.446-.24.857-.24 1.269 0 .24.034.582.102.788 0 .034.035.069.07.069.068 0 .548-.445.89-1.028-.308-.206-.48-.549-.48-.96 0-.72.446-1.097.858-1.097.343 0 .617.24.617.72 0 .308-.103.65-.274.96h.102a.77.77 0 0 0 .584-.24.293.293 0 0 1 .134-.117c.335-.425.83-.74 1.41-.74.48 0 .924.205.959.582.068.515-.378.618-.515.618l-.002-.002c-.138 0-.377-.035-.377-.172 0-.137.309-.068.274-.376-.034-.206-.24-.275-.446-.275-.686 0-1.13.891-1.028 1.611.034.275.171.583.445.583.206 0 .515-.308.652-.754.068-.274.343-.514.583-.514.103 0 .17.034.205.171 0 .069 0 .206-.137.652-.17.308-.171.48-.137.617.034.274.171.48.309.583.034.034.068.102.068.102 0 .069-.034.138-.137.138-.034 0-.068 0-.103-.035-.514-.205-.72-.548-.789-.891-.205.24-.445.377-.72.377-.445 0-.89-.411-.96-.926a1.609 1.609 0 0 1 .075-.649c-.203.13-.422.203-.623.203h-.17c-.447.652-.927 1.098-1.27 1.303a.896.896 0 0 1-.377.104c-.068 0-.171-.035-.205-.104-.095-.152-.156-.392-.193-.667-.481.527-1.145.805-1.453.805-.343 0-.548-.206-.582-.55v-.376c.102-.754.377-1.2.377-1.337a.074.074 0 0 0-.069-.07c-.24 0-1.028.824-1.166 1.373l-.103.445c-.068.309-.377.515-.582.515-.103 0-.172-.035-.206-.172v-.137l.046-.233c-.435.31-.87.508-1.075.508-.308 0-.48-.172-.514-.412-.206.274-.445.412-.754.412-.352 0-.696-.24-.862-.593-.244.275-.523.553-.852.764-.48.309-1.028.549-1.68.549-.582 0-1.097-.309-1.371-.583-.412-.377-.651-.96-.686-1.509-.205-1.68.823-3.84 2.4-4.8.378-.205.755-.343 1.132-.343zm9.77 3.291c-.104 0-.172.172-.172.343 0 .274.137.583.309.755a1.74 1.74 0 0 0 .102-.583c0-.343-.137-.515-.24-.515z"/></symbol>
+    <symbol id="logo-nodejs" viewBox="0 0 24 24"><path d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"/></symbol>
+    <symbol id="logo-hostinger" viewBox="0 0 24 24"><path d="M16.415 0v7.16l5.785 3.384V2.949L16.415 0ZM1.8 0v11.237h18.815L14.89 8.09l-7.457-.003V3.024L1.8 0Zm14.615 20.894v-5.019l-7.514-.005c.007.033-5.82-3.197-5.82-3.197l19.119.091V24l-5.785-3.106ZM1.8 13.551v7.343l5.633 2.949v-6.988L1.8 13.551Z"/></symbol>
+    <symbol id="logo-drupal" viewBox="0 0 24 24"><path d="M15.78 5.113C14.09 3.425 12.48 1.815 11.998 0c-.48 1.815-2.09 3.425-3.778 5.113-2.534 2.53-5.405 5.4-5.405 9.702a9.184 9.185 0 1018.368 0c0-4.303-2.871-7.171-5.405-9.702M6.72 16.954c-.563-.019-2.64-3.6 1.215-7.416l2.55 2.788a.218.218 0 01-.016.325c-.61.625-3.204 3.227-3.527 4.126-.066.186-.164.18-.222.177M12 21.677a3.158 3.158 0 01-3.158-3.159 3.291 3.291 0 01.787-2.087c.57-.696 2.37-2.655 2.37-2.655s1.774 1.988 2.367 2.649a3.09 3.09 0 01.792 2.093A3.158 3.158 0 0112 21.677m6.046-5.123c-.068.15-.223.398-.431.405-.371.014-.411-.177-.686-.583-.604-.892-5.864-6.39-6.848-7.455-.866-.935-.122-1.595.223-1.94C10.736 6.547 12 5.285 12 5.285s3.766 3.574 5.336 6.016c1.57 2.443 1.029 4.556.71 5.253"/></symbol>
+    <symbol id="logo-opencart" viewBox="0 0 640 512"><path d="M423.3 440.7c0 25.3-20.3 45.6-45.6 45.6s-45.8-20.3-45.8-45.6s20.6-45.8 45.8-45.8c25.4 0 45.6 20.5 45.6 45.8m-253.9-45.8c-25.3 0-45.6 20.6-45.6 45.8s20.3 45.6 45.6 45.6s45.8-20.3 45.8-45.6s-20.5-45.8-45.8-45.8m291.7-270C158.9 124.9 81.9 112.1 0 25.7c34.4 51.7 53.3 148.9 373.1 144.2c333.3-5 130 86.1 70.8 188.9c186.7-166.7 319.4-233.9 17.2-233.9"/></symbol>
+    <symbol id="logo-laravel" viewBox="0 0 24 24"><path d="M23.642 5.43a.364.364 0 01.014.1v5.149c0 .135-.073.26-.189.326l-4.323 2.49v4.934a.378.378 0 01-.188.326L9.93 23.949a.316.316 0 01-.066.027c-.008.002-.016.008-.024.01a.348.348 0 01-.192 0c-.011-.002-.02-.008-.03-.012-.02-.008-.042-.014-.062-.025L.533 18.755a.376.376 0 01-.189-.326V2.974c0-.033.005-.066.014-.098.003-.012.01-.02.014-.032a.369.369 0 01.023-.058c.004-.013.015-.022.023-.033l.033-.045c.012-.01.025-.018.037-.027.014-.012.027-.024.041-.034H.53L5.043.05a.375.375 0 01.375 0L9.93 2.647h.002c.015.01.027.021.04.033l.038.027c.013.014.02.03.033.045.008.011.02.021.025.033.01.02.017.038.024.058.003.011.01.021.013.032.01.031.014.064.014.098v9.652l3.76-2.164V5.527c0-.033.004-.066.013-.098.003-.01.01-.02.013-.032a.487.487 0 01.024-.059c.007-.012.018-.02.025-.033.012-.015.021-.03.033-.043.012-.012.025-.02.037-.028.014-.01.026-.023.041-.032h.001l4.513-2.598a.375.375 0 01.375 0l4.513 2.598c.016.01.027.021.042.031.012.01.025.018.036.028.013.014.022.03.034.044.008.012.019.021.024.033.011.02.018.04.024.06.006.01.012.021.015.032zm-.74 5.032V6.179l-1.578.908-2.182 1.256v4.283zm-4.51 7.75v-4.287l-2.147 1.225-6.126 3.498v4.325zM1.093 3.624v14.588l8.273 4.761v-4.325l-4.322-2.445-.002-.003H5.04c-.014-.01-.025-.021-.04-.031-.011-.01-.024-.018-.035-.027l-.001-.002c-.013-.012-.021-.025-.031-.04-.01-.011-.021-.022-.028-.036h-.002c-.008-.014-.013-.031-.02-.047-.006-.016-.014-.027-.018-.043a.49.49 0 01-.008-.057c-.002-.014-.006-.027-.006-.041V5.789l-2.18-1.257zM5.23.81L1.47 2.974l3.76 2.164 3.758-2.164zm1.956 13.505l2.182-1.256V3.624l-1.58.91-2.182 1.255v9.435zm11.581-10.95l-3.76 2.163 3.76 2.163 3.759-2.164zm-.376 4.978L16.21 7.087 14.63 6.18v4.283l2.182 1.256 1.58.908zm-8.65 9.654l5.514-3.148 2.756-1.572-3.757-2.163-4.323 2.489-3.941 2.27z"/></symbol>
+  </svg>
+
+  <!-- ============================================================
+       STICKY HEADER
+       ============================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="logo" href="#home" aria-label="SocialPress Media Solutions - home">
+        <span class="logo__mark" aria-hidden="true">SP</span>
+        <span class="logo__text">
+          <span class="logo__name">SocialPress</span>
+          <span class="logo__tag">Media Solutions</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__link" href="#services">Services</a>
+        <a class="nav__link" href="#work">Work</a>
+        <a class="nav__link" href="#process">Process</a>
+        <a class="nav__link" href="#founders">Founders</a>
+        <a class="nav__link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--primary nav__cta" href="#contact-form">Get a Free Quote</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Mobile">
+        <a class="mobile-nav__link" href="#services">Services <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+        <a class="mobile-nav__link" href="#work">Our Work <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+        <a class="mobile-nav__link" href="#process">Process <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+        <a class="mobile-nav__link" href="#founders">Founders <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+        <a class="mobile-nav__link" href="#testimonials">Testimonials <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+        <a class="mobile-nav__link" href="#faq">FAQ <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+        <a class="mobile-nav__link" href="#contact">Contact <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+        <a class="btn btn--primary" href="#contact-form">Get a Free Quote <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+        <div class="mobile-menu__contact">
+          <a href="tel:+919252145887">Call +91 92521 45887</a>
+          <a href="mailto:contact@socialpress.in">contact@socialpress.in</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================================================
+         HERO
+         Video: Pexels video 7989451 by Mikhail Nilov, free Pexels license.
+         Source page: https://www.pexels.com/video/team-are-working-using-their-laptop-7989451/
+         The poster image and a dark gradient keep text readable if the
+         video is slow, blocked or the visitor prefers reduced motion.
+         ============================================================ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__poster" src="assets/hero-poster.jpg" width="1600" height="1066" alt="" fetchpriority="high" decoding="async">
+        <video class="hero__video" id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" tabindex="-1" aria-hidden="true">
+          <source src="https://videos.pexels.com/video-files/7989451/7989451-hd_1920_1080_25fps.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__blobs" aria-hidden="true">
+        <span class="blob blob--hero-1"></span>
+        <span class="blob blob--hero-2"></span>
+        <span class="blob blob--hero-3"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__badge reveal"><span class="dot" aria-hidden="true"></span> Digital agency · Makrana, Rajasthan</p>
+          <h1 class="hero__title reveal" id="hero-title" style="--delay: 70ms">Big ideas.<br><span class="serif">Built to perform.</span></h1>
+          <p class="hero__lead reveal" style="--delay: 140ms">SocialPress Media Solutions is your full-stack digital partner in Rajasthan. We design websites people trust, build web apps that scale, and run SEO and ad campaigns that turn attention into real enquiries.</p>
+          <div class="hero__actions reveal" style="--delay: 210ms">
+            <a class="btn btn--primary" href="#contact-form">Get a Free Quote <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+            <a class="btn btn--ghost btn--down" href="#services">View Services <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"></use></svg></a>
+          </div>
+          <ul class="hero__proof reveal" style="--delay: 280ms" aria-label="Agency highlights">
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg> 150+ projects delivered</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg> 80+ happy clients</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg> Web and marketing under one roof</li>
+          </ul>
+        </div>
+
+        <!-- Decorative floating glass cards. Sample dashboard numbers: edit or remove freely. -->
+        <div class="hero__visual reveal" style="--delay: 260ms" aria-hidden="true">
+          <span class="hero__orbit"></span>
+          <div class="growth-card">
+            <div class="growth-card__head">
+              <span class="growth-card__live">Live growth snapshot</span>
+              <span class="growth-card__tag">This month</span>
+            </div>
+            <p class="growth-card__label">Qualified leads</p>
+            <div class="growth-card__value">
+              <strong>248</strong>
+              <span class="growth-card__trend"><svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg> 32%</span>
+            </div>
+            <div class="growth-card__chart">
+              <svg viewBox="0 0 300 112" role="presentation" focusable="false">
+                <defs>
+                  <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFC247"/><stop offset="1" stop-color="#FF5A36"/>
+                  </linearGradient>
+                  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#6FE7C8" stop-opacity=".32"/><stop offset="1" stop-color="#6FE7C8" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <g stroke="rgba(255,255,255,.1)" stroke-width="1" stroke-dasharray="3 5">
+                  <line x1="0" y1="26" x2="300" y2="26"/><line x1="0" y1="58" x2="300" y2="58"/><line x1="0" y1="90" x2="300" y2="90"/>
+                </g>
+                <g fill="url(#barGrad)" opacity=".92">
+                  <rect x="8" y="78" width="18" height="26" rx="5"/><rect x="46" y="66" width="18" height="38" rx="5"/>
+                  <rect x="84" y="72" width="18" height="32" rx="5"/><rect x="122" y="54" width="18" height="50" rx="5"/>
+                  <rect x="160" y="58" width="18" height="46" rx="5"/><rect x="198" y="40" width="18" height="64" rx="5"/>
+                  <rect x="236" y="32" width="18" height="72" rx="5"/><rect x="274" y="16" width="18" height="88" rx="5"/>
+                </g>
+                <path d="M17 78 L55 66 L93 72 L131 54 L169 58 L207 40 L245 32 L283 16 L283 104 L17 104 Z" fill="url(#areaGrad)"/>
+                <path d="M17 78 L55 66 L93 72 L131 54 L169 58 L207 40 L245 32 L283 16" fill="none" stroke="#6FE7C8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="283" cy="16" r="4.2" fill="#FFC247" stroke="#0E1224" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="growth-card__foot"><span>SEO</span><span>Google Ads</span><span>Meta Ads</span></div>
+          </div>
+
+          <div class="float-chip float-chip--seo">
+            <span class="float-chip__icon"><svg class="icon" aria-hidden="true"><use href="#icon-seo"></use></svg></span>
+            <span><strong>SEO</strong><small>Organic growth</small></span>
+          </div>
+          <div class="float-chip float-chip--ads">
+            <span class="float-chip__icon"><svg class="icon" aria-hidden="true"><use href="#icon-search-plus"></use></svg></span>
+            <span><strong>Google Ads</strong><small>High-intent clicks</small></span>
+          </div>
+          <div class="float-chip float-chip--apps">
+            <span class="float-chip__icon"><svg class="icon" aria-hidden="true"><use href="#icon-app"></use></svg></span>
+            <span><strong>Web Apps</strong><small>Built to scale</small></span>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#services"><span class="hero__scroll-line" aria-hidden="true"></span> Scroll to explore</a>
+    </section>
+
+    <!-- Decorative scrolling strip; the same services are listed in the sections below. -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span class="marquee__item">Websites that sell <svg class="icon icon--fill"><use href="#icon-spark"></use></svg></span>
+          <span class="marquee__item">Campaigns that scale <svg class="icon icon--fill"><use href="#icon-spark"></use></svg></span>
+          <span class="marquee__item">Apps that work <svg class="icon icon--fill"><use href="#icon-spark"></use></svg></span>
+          <span class="marquee__item">SEO that compounds <svg class="icon icon--fill"><use href="#icon-spark"></use></svg></span>
+          <span class="marquee__item">Brands that stand out <svg class="icon icon--fill"><use href="#icon-spark"></use></svg></span>
+        </div>
+        <div class="marquee__group">
+          <span class="marquee__item">Websites that sell <svg class="icon icon--fill"><use href="#icon-spark"></use></svg></span>
+          <span class="marquee__item">Campaigns that scale <svg class="icon icon--fill"><use href="#icon-spark"></use></svg></span>
+          <span class="marquee__item">Apps that work <svg class="icon icon--fill"><use href="#icon-spark"></use></svg></span>
+          <span class="marquee__item">SEO that compounds <svg class="icon icon--fill"><use href="#icon-spark"></use></svg></span>
+          <span class="marquee__item">Brands that stand out <svg class="icon icon--fill"><use href="#icon-spark"></use></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         SERVICES
+         EDIT: service card titles, descriptions, icons and order below.
+         Each card links to the contact form and pre-selects its service.
+         ============================================================ -->
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <span class="blob services__blob" aria-hidden="true"></span>
+      <div class="container">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="eyebrow">What we do</p>
+            <h2 id="services-title">Everything your brand needs to <span class="serif">show up and stand out.</span></h2>
+          </div>
+          <p class="section-head__copy reveal" style="--delay: 90ms">From the first line of code to the final ad click, one team can build it, rank it and sell it. Pick a service below, or bring us a problem and we will shape the right solution.</p>
+        </div>
+
+        <!-- EDIT: full capability list (the first service list requested by the client) -->
+        <div class="capabilities reveal" aria-label="Full service list">
+          <span class="capabilities__label">Our full service list</span>
+          <ul class="capabilities__list">
+            <li>Web Development</li>
+            <li>SEO services</li>
+            <li>Digital Marketing</li>
+            <li>Web Apps development</li>
+            <li>Custom Projects</li>
+            <li>WordPress theme development</li>
+            <li>WordPress plugins</li>
+            <li>Meta Ad Manager</li>
+            <li>Google Paid Marketing</li>
+            <li>PPC agency</li>
+          </ul>
+        </div>
+
+        <div class="services-grid">
+          <a class="service-card reveal" href="#contact-form" data-service="Web Projects" aria-label="Web Projects - get a quote" style="--delay: 0ms">
+            <div class="service-card__top">
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-web"></use></svg></span>
+              <span class="service-card__num" aria-hidden="true">01</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Web Projects</h3>
+              <p class="service-card__text">Custom business websites that look sharp, load fast and turn visitors into enquiries.</p>
+            </div>
+            <span class="service-card__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+          </a>
+
+          <a class="service-card reveal" href="#contact-form" data-service="WordPress Website Development" aria-label="WordPress Website Development - get a quote" style="--delay: 70ms">
+            <div class="service-card__top">
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-layout"></use></svg></span>
+              <span class="service-card__num" aria-hidden="true">02</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">WordPress Website Development</h3>
+              <p class="service-card__text">Editor-friendly WordPress sites shaped around your brand, your content and your goals.</p>
+            </div>
+            <span class="service-card__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+          </a>
+
+          <a class="service-card reveal" href="#contact-form" data-service="Node JS project development" aria-label="Node JS project development - get a quote" style="--delay: 140ms">
+            <div class="service-card__top">
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-node"></use></svg></span>
+              <span class="service-card__num" aria-hidden="true">03</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Node JS project development</h3>
+              <p class="service-card__text">Fast, scalable back ends and APIs for portals, marketplaces and real-time products.</p>
+            </div>
+            <span class="service-card__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+          </a>
+
+          <a class="service-card reveal" href="#contact-form" data-service="Shopify Website" aria-label="Shopify Website - get a quote" style="--delay: 210ms">
+            <div class="service-card__top">
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-bag"></use></svg></span>
+              <span class="service-card__num" aria-hidden="true">04</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Shopify Website</h3>
+              <p class="service-card__text">Conversion-focused Shopify storefronts, set up to sell from day one.</p>
+            </div>
+            <span class="service-card__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+          </a>
+
+          <a class="service-card reveal" href="#contact-form" data-service="WooCommerce Stores" aria-label="WooCommerce Stores - get a quote" style="--delay: 0ms">
+            <div class="service-card__top">
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-cart"></use></svg></span>
+              <span class="service-card__num" aria-hidden="true">05</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">WooCommerce Stores</h3>
+              <p class="service-card__text">Flexible WordPress stores with smooth checkout, payments and catalogue management.</p>
+            </div>
+            <span class="service-card__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+          </a>
+
+          <a class="service-card reveal" href="#contact-form" data-service="Web Apps" aria-label="Web Apps - get a quote" style="--delay: 80ms">
+            <div class="service-card__top">
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-app"></use></svg></span>
+              <span class="service-card__num" aria-hidden="true">06</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Web Apps</h3>
+              <p class="service-card__text">Dashboards, booking tools and SaaS products built for everyday real-world use.</p>
+            </div>
+            <span class="service-card__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+          </a>
+
+          <a class="service-card reveal" href="#contact-form" data-service="SEO" aria-label="SEO - get a quote" style="--delay: 160ms">
+            <div class="service-card__top">
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-seo"></use></svg></span>
+              <span class="service-card__num" aria-hidden="true">07</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">SEO</h3>
+              <p class="service-card__text">Technical fixes, local SEO and useful content that earn rankings and qualified traffic.</p>
+            </div>
+            <span class="service-card__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+          </a>
+
+          <a class="service-card reveal" href="#contact-form" data-service="Paid Campaign Manager" aria-label="Paid Campaign Manager - get a quote" style="--delay: 0ms">
+            <div class="service-card__top">
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg></span>
+              <span class="service-card__num" aria-hidden="true">08</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Paid Campaign Manager</h3>
+              <p class="service-card__text">One accountable manager for your ad budget, creatives, tracking and weekly reporting.</p>
+            </div>
+            <span class="service-card__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+          </a>
+
+          <a class="service-card reveal" href="#contact-form" data-service="Google Paid Campaign" aria-label="Google Paid Campaign - get a quote" style="--delay: 80ms">
+            <div class="service-card__top">
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-search-plus"></use></svg></span>
+              <span class="service-card__num" aria-hidden="true">09</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Google Paid Campaign</h3>
+              <p class="service-card__text">Search and Performance Max campaigns built to capture customers ready to buy now.</p>
+            </div>
+            <span class="service-card__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+          </a>
+
+          <a class="service-card reveal" href="#contact-form" data-service="Meta Ads" aria-label="Meta Ads - get a quote" style="--delay: 160ms">
+            <div class="service-card__top">
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-meta"></use></svg></span>
+              <span class="service-card__num" aria-hidden="true">10</span>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Meta Ads</h3>
+              <p class="service-card__text">Scroll-stopping Facebook and Instagram ads, tested and tuned for leads and sales.</p>
+            </div>
+            <span class="service-card__arrow" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           EDIT: TECHNICAL PLATFORMS SLIDER
+           Add, remove or reorder the platform tiles below. Each row
+           repeats its group once so the scroll loops smoothly; keep
+           both groups in a row the same. Brand names are trademarks
+           of their owners. Logo shapes are stored as <symbol> entries
+           in the SVG sprite at the top of this file.
+           ============================================================ -->
+      <div class="platforms">
+        <div class="container">
+          <div class="platforms__head reveal">
+            <div>
+              <p class="eyebrow">Tools we build with</p>
+              <h2 class="platforms__title" id="platforms-title">Our Technical <span class="serif">Platform</span></h2>
+            </div>
+            <p class="platforms__copy reveal" style="--delay: 90ms">From CMS and store engines to hosting, payments and design tools, we pick the right stack for your project and your budget.</p>
+          </div>
+        </div>
+
+        <div class="platforms__viewport reveal" style="--delay: 120ms" role="group" aria-labelledby="platforms-title">
+          <div class="platforms__row">
+            <ul class="platforms__group">
+              <li class="platform-tile" style="--brand:#21759B">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false"><use href="#logo-wordpress"></use></svg></span>
+                <span class="platform-tile__name">WordPress</span>
+              </li>
+              <li class="platform-tile" style="--brand:#96588A">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false"><use href="#logo-woocommerce"></use></svg></span>
+                <span class="platform-tile__name">WooCommerce</span>
+              </li>
+              <li class="platform-tile" style="--brand:#4E9A3E">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false"><use href="#logo-shopify"></use></svg></span>
+                <span class="platform-tile__name">Shopify</span>
+              </li>
+              <li class="platform-tile" style="--brand:#4285F4">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false"><use href="#logo-googleads"></use></svg></span>
+                <span class="platform-tile__name">Google Ads</span>
+              </li>
+              <li class="platform-tile" style="--brand:#00A3E0">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo platform-tile__logo--wide" viewBox="0 0 24 24" focusable="false"><use href="#logo-payu"></use></svg></span>
+                <span class="platform-tile__name">PayU Payment</span>
+              </li>
+              <li class="platform-tile" style="--brand:#06B6C4">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false"><use href="#logo-canva"></use></svg></span>
+                <span class="platform-tile__name">Canva</span>
+              </li>
+              <li class="platform-tile" style="--brand:#5FA04E">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false"><use href="#logo-nodejs"></use></svg></span>
+                <span class="platform-tile__name">Node.js</span>
+              </li>
+            </ul>
+            <ul class="platforms__group" aria-hidden="true">
+              <li class="platform-tile" style="--brand:#21759B">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-wordpress"></use></svg></span>
+                <span class="platform-tile__name">WordPress</span>
+              </li>
+              <li class="platform-tile" style="--brand:#96588A">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-woocommerce"></use></svg></span>
+                <span class="platform-tile__name">WooCommerce</span>
+              </li>
+              <li class="platform-tile" style="--brand:#4E9A3E">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-shopify"></use></svg></span>
+                <span class="platform-tile__name">Shopify</span>
+              </li>
+              <li class="platform-tile" style="--brand:#4285F4">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-googleads"></use></svg></span>
+                <span class="platform-tile__name">Google Ads</span>
+              </li>
+              <li class="platform-tile" style="--brand:#00A3E0">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo platform-tile__logo--wide" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-payu"></use></svg></span>
+                <span class="platform-tile__name">PayU Payment</span>
+              </li>
+              <li class="platform-tile" style="--brand:#06B6C4">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-canva"></use></svg></span>
+                <span class="platform-tile__name">Canva</span>
+              </li>
+              <li class="platform-tile" style="--brand:#5FA04E">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-nodejs"></use></svg></span>
+                <span class="platform-tile__name">Node.js</span>
+              </li>
+            </ul>
+          </div>
+          <div class="platforms__row platforms__row--reverse">
+            <ul class="platforms__group">
+              <li class="platform-tile" style="--brand:#673DE6">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false"><use href="#logo-hostinger"></use></svg></span>
+                <span class="platform-tile__name">Hostinger</span>
+              </li>
+              <li class="platform-tile" style="--brand:#0B5CD5">
+                <span class="platform-tile__icon" aria-hidden="true"><span class="platform-tile__mark">MW</span></span>
+                <span class="platform-tile__name">MilesWeb</span>
+              </li>
+              <li class="platform-tile" style="--brand:#0678BE">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false"><use href="#logo-drupal"></use></svg></span>
+                <span class="platform-tile__name">Drupal</span>
+              </li>
+              <li class="platform-tile" style="--brand:#E4572E">
+                <span class="platform-tile__icon" aria-hidden="true"><span class="platform-tile__mark">AC</span></span>
+                <span class="platform-tile__name">AbanteCart</span>
+              </li>
+              <li class="platform-tile" style="--brand:#1E9BD7">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo platform-tile__logo--wide" viewBox="0 0 24 24" focusable="false"><use href="#logo-opencart"></use></svg></span>
+                <span class="platform-tile__name">OpenCart</span>
+              </li>
+              <li class="platform-tile" style="--brand:#FF2D20">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false"><use href="#logo-laravel"></use></svg></span>
+                <span class="platform-tile__name">Laravel</span>
+              </li>
+              <li class="platform-tile" style="--brand:#FF5A36">
+                <span class="platform-tile__icon" aria-hidden="true"><span class="platform-tile__mark">FB</span></span>
+                <span class="platform-tile__name">Freebuff</span>
+              </li>
+            </ul>
+            <ul class="platforms__group" aria-hidden="true">
+              <li class="platform-tile" style="--brand:#673DE6">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-hostinger"></use></svg></span>
+                <span class="platform-tile__name">Hostinger</span>
+              </li>
+              <li class="platform-tile" style="--brand:#0B5CD5">
+                <span class="platform-tile__icon" aria-hidden="true"><span class="platform-tile__mark" aria-hidden="true">MW</span></span>
+                <span class="platform-tile__name">MilesWeb</span>
+              </li>
+              <li class="platform-tile" style="--brand:#0678BE">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-drupal"></use></svg></span>
+                <span class="platform-tile__name">Drupal</span>
+              </li>
+              <li class="platform-tile" style="--brand:#E4572E">
+                <span class="platform-tile__icon" aria-hidden="true"><span class="platform-tile__mark" aria-hidden="true">AC</span></span>
+                <span class="platform-tile__name">AbanteCart</span>
+              </li>
+              <li class="platform-tile" style="--brand:#1E9BD7">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo platform-tile__logo--wide" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-opencart"></use></svg></span>
+                <span class="platform-tile__name">OpenCart</span>
+              </li>
+              <li class="platform-tile" style="--brand:#FF2D20">
+                <span class="platform-tile__icon" aria-hidden="true"><svg class="platform-tile__logo" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#logo-laravel"></use></svg></span>
+                <span class="platform-tile__name">Laravel</span>
+              </li>
+              <li class="platform-tile" style="--brand:#FF5A36">
+                <span class="platform-tile__icon" aria-hidden="true"><span class="platform-tile__mark" aria-hidden="true">FB</span></span>
+                <span class="platform-tile__name">Freebuff</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         STATS COUNTERS
+         EDIT: STATS COUNTERS. Check the numbers are correct, then change data-count
+         (the number) and data-suffix (shown after the number).
+         Also update the text inside the span as a no-JavaScript fallback.
+         ============================================================ -->
+    <section class="stats" id="stats" aria-labelledby="stats-title">
+      <div class="container">
+        <div class="stats__panel">
+          <span class="blob stats__blob-1" aria-hidden="true"></span>
+          <span class="blob stats__blob-2" aria-hidden="true"></span>
+          <div class="stats__intro">
+            <div class="reveal">
+              <p class="eyebrow eyebrow--mango">By the numbers</p>
+              <h2 class="stats__title" id="stats-title">Numbers that show our <span class="serif">momentum.</span></h2>
+            </div>
+            <p class="stats__copy reveal" style="--delay: 90ms">Every launch, ranking and campaign has taught us something. Here is a quick look at where SocialPress stands today.</p>
+          </div>
+
+          <div class="stats__grid">
+            <div class="stat reveal">
+              <span class="stat__value" data-count="150" data-suffix="+">150+</span>
+              <span class="stat__label">Projects Delivered</span>
+            </div>
+            <div class="stat reveal" style="--delay: 80ms">
+              <span class="stat__value" data-count="80" data-suffix="+">80+</span>
+              <span class="stat__label">Happy Clients</span>
+            </div>
+            <div class="stat reveal" style="--delay: 160ms">
+              <span class="stat__value" data-count="5" data-suffix="+">5+</span>
+              <span class="stat__label">Years Experience</span>
+            </div>
+            <div class="stat reveal" style="--delay: 240ms">
+              <span class="stat__value" data-count="12" data-suffix="+">12+</span>
+              <span class="stat__label">Services</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PORTFOLIO
+         EDIT: replace the four client projects, images, alt text,
+         copy and links. Cards with a website link open it in a new tab.
+         ============================================================ -->
+    <section class="work section" id="work" aria-labelledby="work-title">
+      <span class="blob work__blob" aria-hidden="true"></span>
+      <span class="blob work__blob-2" aria-hidden="true"></span>
+      <div class="container">
+        <div class="section-head section-head--dark">
+          <div class="reveal">
+            <p class="eyebrow">Our work</p>
+            <h2 id="work-title">Work that looks good. <span class="serif">And works hard.</span></h2>
+          </div>
+          <p class="section-head__copy reveal" style="--delay: 90ms">Real businesses, real websites. Here is a look at some of the projects we have delivered for clients in Rajasthan, Delhi and beyond.</p>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card reveal" style="--delay: 0ms">
+            <div class="work-card__media">
+              <img src="assets/work-naseem.jpg" width="900" height="650" loading="lazy" decoding="async" alt="White Makrana marble slabs on display in a bright showroom">
+              <div class="work-card__badges"><span class="badge">Marble &amp; Stone</span></div>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__meta">Website Development <span aria-hidden="true">·</span> Makrana</p>
+              <h3 class="work-card__title"><a href="https://naturalnaseemmarbles.com" target="_blank" rel="noopener noreferrer">Natural Naseem Marbles</a></h3>
+              <p class="work-card__text">A professional website for a Makrana marble business. It presents their products and business online in a clear, user-friendly way.</p>
+              <a class="work-card__visit" href="https://naturalnaseemmarbles.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Natural Naseem Marbles website (opens in a new tab)">Visit website <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="work-card reveal" style="--delay: 90ms">
+            <div class="work-card__media">
+              <img src="assets/work-hashim.jpg" width="900" height="650" loading="lazy" decoding="async" alt="Artisan polishing an intricate floral marble inlay panel">
+              <div class="work-card__badges"><span class="badge">Marble Inlay Art</span></div>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__meta">Website Development <span aria-hidden="true">·</span> Social Media Marketing</p>
+              <h3 class="work-card__title"><a href="https://hashimmarble.com" target="_blank" rel="noopener noreferrer">Hashim Marble Art</a></h3>
+              <p class="work-card__text">A professional website for a Makrana marble inlay studio, supported by social media marketing to improve its online presence.</p>
+              <a class="work-card__visit" href="https://hashimmarble.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Hashim Marble Art website (opens in a new tab)">Visit website <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="work-card reveal" style="--delay: 0ms">
+            <div class="work-card__media">
+              <img src="assets/work-casa.jpg" width="900" height="650" loading="lazy" decoding="async" alt="Modern furniture showroom with a beige sofa, wooden dining table and display shelves">
+              <div class="work-card__badges"><span class="badge">Furniture &amp; Home</span></div>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__meta">eCommerce <span aria-hidden="true">·</span> Marketplace Management</p>
+              <h3 class="work-card__title"><a href="https://casafurnishing.co.in" target="_blank" rel="noopener noreferrer">Casa Furnishing</a></h3>
+              <p class="work-card__text">Website development, eCommerce setup, social media management and growth on Flipkart and Amazon for a New Delhi furnishing business.</p>
+              <a class="work-card__visit" href="https://casafurnishing.co.in" target="_blank" rel="noopener noreferrer" aria-label="Visit Casa Furnishing website (opens in a new tab)">Visit website <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="work-card reveal" style="--delay: 90ms">
+            <div class="work-card__media">
+              <img src="assets/work-rahim.jpg" width="900" height="650" loading="lazy" decoding="async" alt="Stacked white marble blocks with a polished slab and stone tools in the foreground">
+              <div class="work-card__badges"><span class="badge">Marble &amp; Stone</span></div>
+            </div>
+            <div class="work-card__body">
+              <p class="work-card__meta">Social Media Marketing <span aria-hidden="true">·</span> Digital Solutions</p>
+              <h3 class="work-card__title">Rahim Marble Company</h3>
+              <p class="work-card__text">Social media marketing and practical digital support for a traditional marble business, helping it reach more customers online.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="work__footnote reveal">Want a website like these for your business? <a href="#contact-form">Let’s talk.</a></p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY CHOOSE US + PROCESS
+         EDIT: reasons, process steps and deliverables below.
+         ============================================================ -->
+    <section class="process section" id="process" aria-labelledby="process-title">
+      <span class="blob process__blob" aria-hidden="true"></span>
+      <div class="container">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="eyebrow">Why choose us</p>
+            <h2 id="process-title">One team. <span class="serif">Zero hand-offs.</span></h2>
+          </div>
+          <p class="section-head__copy reveal" style="--delay: 90ms">Most businesses piece together a web designer, a developer and an ads manager. With SocialPress, one joined-up team owns the whole journey from first click to final conversion.</p>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card why-card--dark reveal">
+            <div class="why-card__top">
+              <span class="why-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-bolt"></use></svg></span>
+              <span class="why-card__num" aria-hidden="true">01</span>
+            </div>
+            <h3>Both sides of the funnel</h3>
+            <p>A website built to convert and a campaign built to fill it. You get one plan, one point of contact and no finger-pointing between agencies.</p>
+          </article>
+
+          <article class="why-card reveal" style="--delay: 90ms">
+            <div class="why-card__top">
+              <span class="why-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-chat"></use></svg></span>
+              <span class="why-card__num" aria-hidden="true">02</span>
+            </div>
+            <h3>Straight talk, clear updates</h3>
+            <p>No jargon and no vanishing acts. You get a named point of contact, a simple weekly update and honest advice on what will actually move the needle.</p>
+          </article>
+
+          <article class="why-card reveal" style="--delay: 180ms">
+            <div class="why-card__top">
+              <span class="why-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-chart"></use></svg></span>
+              <span class="why-card__num" aria-hidden="true">03</span>
+            </div>
+            <h3>Built to be measured</h3>
+            <p>Every project starts with clear goals. We set up tracking, watch the numbers that matter and send reports you can read in five minutes.</p>
+          </article>
+        </div>
+
+        <div class="process__head">
+          <div class="reveal">
+            <p class="eyebrow">How we work</p>
+            <h3 class="process__title">Four clear steps. <span class="serif">No guesswork.</span></h3>
+          </div>
+          <p class="process__copy reveal" style="--delay: 80ms">You always know what is happening, what comes next and why it matters.</p>
+        </div>
+
+        <ol class="process-steps">
+          <li class="process-step reveal">
+            <div class="process-step__top">
+              <span class="process-step__num" aria-hidden="true">01</span>
+            </div>
+            <h3>Discover</h3>
+            <p>We learn your business, customers and competitors. You get a clear brief, scope and success measures before we write a single line of code.</p>
+            <p class="process-step__meta">Brief <span aria-hidden="true">·</span> Scope <span aria-hidden="true">·</span> Success metrics</p>
+          </li>
+          <li class="process-step reveal" style="--delay: 80ms">
+            <div class="process-step__top">
+              <span class="process-step__num" aria-hidden="true">02</span>
+            </div>
+            <h3>Design</h3>
+            <p>We map the user journey and design a clean, on-brand interface. You review it early and shape it with us, before development begins.</p>
+            <p class="process-step__meta">Structure <span aria-hidden="true">·</span> UI design <span aria-hidden="true">·</span> Content plan</p>
+          </li>
+          <li class="process-step reveal" style="--delay: 160ms">
+            <div class="process-step__top">
+              <span class="process-step__num" aria-hidden="true">03</span>
+            </div>
+            <h3>Develop</h3>
+            <p>We build fast, secure and search-ready. You see progress on a staging link at every stage, so there are no big surprises at launch.</p>
+            <p class="process-step__meta">Build <span aria-hidden="true">·</span> Testing <span aria-hidden="true">·</span> Staging review</p>
+          </li>
+          <li class="process-step reveal" style="--delay: 240ms">
+            <div class="process-step__top">
+              <span class="process-step__num" aria-hidden="true">04</span>
+            </div>
+            <h3>Deliver</h3>
+            <p>We test, launch and optimise. After go-live, we track results, report clearly and keep improving the parts that matter most to your growth.</p>
+            <p class="process-step__meta">Launch <span aria-hidden="true">·</span> Tracking <span aria-hidden="true">·</span> Optimisation</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FOUNDERS
+         EDIT: founder names, roles, lines and tags below.
+         Initials are used instead of stock headshots so real people are
+         not misrepresented. Swap in real portraits if the client supplies them.
+         ============================================================ -->
+    <section class="founders section" id="founders" aria-labelledby="founders-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="eyebrow">The founders</p>
+            <h2 id="founders-title">Founded by <span class="serif">two techie minds.</span></h2>
+          </div>
+          <p class="section-head__copy reveal" style="--delay: 90ms">SocialPress Media Solutions was founded by two techie minds, Suresh Kumar and Sikander Rander. They believe a business should never have to choose between a strong website and strong marketing.</p>
+        </div>
+
+        <div class="founder-grid">
+          <article class="founder-card founder-card--ink reveal">
+            <div class="founder-card__top">
+              <span class="founder-card__badge">Co-founder</span>
+              <span class="founder-card__monogram" aria-hidden="true">SK</span>
+            </div>
+            <div class="founder-card__body">
+              <p class="founder-card__role">Web &amp; Technology</p>
+              <h3 class="founder-card__name">Suresh Kumar</h3>
+              <p class="founder-card__line">Suresh turns business ideas into fast, reliable websites, web apps and custom platforms. He cares about clean code, quick load times and tools your team will actually enjoy using.</p>
+              <ul class="founder-card__tags" aria-label="Suresh's focus areas">
+                <li>Web</li><li>Web Apps</li><li>WordPress</li><li>Node.js</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="founder-card founder-card--coral reveal" style="--delay: 100ms">
+            <div class="founder-card__top">
+              <span class="founder-card__badge">Co-founder</span>
+              <span class="founder-card__monogram" aria-hidden="true">SR</span>
+            </div>
+            <div class="founder-card__body">
+              <p class="founder-card__role">Marketing &amp; Growth</p>
+              <h3 class="founder-card__name">Sikander Rander</h3>
+              <p class="founder-card__line">Sikander builds SEO and paid campaigns that bring the right people in and keep them coming back. He watches every rupee of ad spend and turns the data into the next smart move.</p>
+              <ul class="founder-card__tags" aria-label="Sikander's focus areas">
+                <li>SEO</li><li>Google Ads</li><li>Meta Ads</li><li>Analytics</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+         EDIT: TESTIMONIALS. Replace names, roles, quotes and initials
+         with approved client feedback when it changes.
+         ============================================================ -->
+    <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-title">
+      <span class="blob testimonials__blob" aria-hidden="true"></span>
+      <div class="container">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="eyebrow">Client stories</p>
+            <h2 id="testimonials-title">Kind words from <span class="serif">people who trusted us.</span></h2>
+          </div>
+          <p class="section-head__copy reveal" style="--delay: 90ms">We measure success in enquiries, rankings and revenue. Here is what that looks like in the words of the people we build for.</p>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <span class="testimonial-card__mark" aria-hidden="true">&ldquo;</span>
+            <div class="testimonial-card__stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+            </div>
+            <blockquote>
+              <p>Working with SocialPress Media Solutions was a great experience. They developed a professional and attractive website for our marble business, Natural Naseem Marbles. The website perfectly represents our products and business online. Their team understood our requirements, provided excellent support, and delivered a user-friendly website. Highly recommended for anyone looking for quality website development services.</p>
+            </blockquote>
+            <div class="testimonial-card__person">
+              <span class="testimonial-card__avatar" aria-hidden="true">NA</span>
+              <div>
+                <p class="testimonial-card__name">Naseem Ahmed</p>
+                <p class="testimonial-card__role">Natural Naseem Marbles · Makrana</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal" style="--delay: 90ms">
+            <span class="testimonial-card__mark" aria-hidden="true">&ldquo;</span>
+            <div class="testimonial-card__stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+            </div>
+            <blockquote>
+              <p class="testimonial-card__title">Great Website and Support</p>
+              <p>I am very satisfied with the services provided by SocialPress Media Solutions. They developed our website, Hashim Marble, with a professional design and helped us improve our online presence through social media marketing. Their team is creative, cooperative, and understands business requirements very well. A reliable digital partner for website development and online promotion.</p>
+            </blockquote>
+            <div class="testimonial-card__person">
+              <span class="testimonial-card__avatar" aria-hidden="true">CM</span>
+              <div>
+                <p class="testimonial-card__name">Chand Mohammed</p>
+                <p class="testimonial-card__role">Hashim Marble Art · Makrana</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card testimonial-card--featured reveal">
+            <span class="testimonial-card__mark" aria-hidden="true">&ldquo;</span>
+            <div class="testimonial-card__stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+            </div>
+            <blockquote>
+              <p class="testimonial-card__title">Complete eCommerce &amp; Digital Management</p>
+              <p>SocialPress Media Solutions has been a valuable digital partner for our business. They helped us with professional website development, eCommerce setup, marketplace management, and social media management. Their team understands the needs of online businesses and provides practical digital solutions. From website presentation to managing our online presence, their support has been excellent. Highly recommended for businesses looking to grow digitally. They help us grow on Flipkart and Amazon.</p>
+            </blockquote>
+            <div class="testimonial-card__person">
+              <span class="testimonial-card__avatar" aria-hidden="true">VS</span>
+              <div>
+                <p class="testimonial-card__name">Vicky Shekhawat</p>
+                <p class="testimonial-card__role">Casa Furnishing · New Delhi</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal" style="--delay: 90ms">
+            <span class="testimonial-card__mark" aria-hidden="true">&ldquo;</span>
+            <div class="testimonial-card__stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+            </div>
+            <blockquote>
+              <p class="testimonial-card__title">Reliable Digital Marketing &amp; Business Support</p>
+              <p>I had a great experience with SocialPress Media Solutions. They have helped our business, Rahim Marble Company, with social media marketing and various digital solutions. Their team is helpful, professional, and always ready to provide the right guidance. They make digital technology easier for traditional businesses and help improve their online presence. I appreciate their dedication and support.</p>
+            </blockquote>
+            <div class="testimonial-card__person">
+              <span class="testimonial-card__avatar" aria-hidden="true">AB</span>
+              <div>
+                <p class="testimonial-card__name">Anwar Bhati</p>
+                <p class="testimonial-card__role">Rahim Marble Company</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ ACCORDION
+         EDIT: questions and answers below. The first item is open by default.
+         ============================================================ -->
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <span class="blob faq__blob" aria-hidden="true"></span>
+      <div class="container">
+        <div class="faq__grid">
+          <div class="faq__intro reveal">
+            <p class="eyebrow">Questions, answered</p>
+            <h2 id="faq-title">Everything you might be <span class="serif">wondering.</span></h2>
+            <p class="faq__copy">Still unsure? Call us or send a message. We will give you a straight answer, not a sales pitch.</p>
+            <div class="faq__contact">
+              <a class="btn btn--ink" href="#contact-form">Ask us anything <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+              <a class="btn btn--outline" href="tel:+919252145887"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg> +91 92521 45887</a>
+            </div>
+          </div>
+
+          <div class="faq-list reveal" style="--delay: 100ms">
+            <div class="faq-item is-open">
+              <h3>
+                <button class="faq-question" type="button" id="faq-button-1" aria-controls="faq-panel-1" aria-expanded="true">
+                  <span>How long does a typical website take?</span><span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-panel-1" role="region" aria-labelledby="faq-button-1">
+                <div class="faq-answer__inner"><p>Most business websites take 3 to 5 weeks from kick-off to launch. Larger online stores or web apps usually take 6 to 10 weeks. After the first call, you get a clear timeline with milestones, so you always know what is coming next.</p></div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button class="faq-question" type="button" id="faq-button-2" aria-controls="faq-panel-2" aria-expanded="false">
+                  <span>Do you work with businesses outside Rajasthan?</span><span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-panel-2" role="region" aria-labelledby="faq-button-2" aria-hidden="true" inert>
+                <div class="faq-answer__inner"><p>Yes. We are based in Makrana, Rajasthan, and work with clients across India. Calls, reviews and creative approvals all happen online over phone, WhatsApp, Google Meet or Zoom, so distance is never a problem.</p></div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button class="faq-question" type="button" id="faq-button-3" aria-controls="faq-panel-3" aria-expanded="false">
+                  <span>How do you price your projects?</span><span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-panel-3" role="region" aria-labelledby="faq-button-3" aria-hidden="true" inert>
+                <div class="faq-answer__inner"><p>Every project gets a fixed quote after a short discovery call, based on the pages, features and timeline you need. There are no hidden charges. You pay in simple milestones, and campaign management can be added as a monthly retainer.</p></div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button class="faq-question" type="button" id="faq-button-4" aria-controls="faq-panel-4" aria-expanded="false">
+                  <span>Can you handle both my website and my ad campaigns?</span><span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-panel-4" role="region" aria-labelledby="faq-button-4" aria-hidden="true" inert>
+                <div class="faq-answer__inner"><p>Yes, and that is where we do our best work. We build the landing pages, set up analytics and tracking, then run SEO, Google Ads and Meta Ads as one connected system. Nothing gets lost between a web team and a marketing team.</p></div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button class="faq-question" type="button" id="faq-button-5" aria-controls="faq-panel-5" aria-expanded="false">
+                  <span>Do you provide support after launch?</span><span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-panel-5" role="region" aria-labelledby="faq-button-5" aria-hidden="true" inert>
+                <div class="faq-answer__inner"><p>Yes. Every project includes a proper handover and a support window after launch. After that, you can choose a monthly care plan for updates, backups, security and ongoing campaign optimisation, or simply call us when you need a hand.</p></div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button class="faq-question" type="button" id="faq-button-6" aria-controls="faq-panel-6" aria-expanded="false">
+                  <span>How do we get started?</span><span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-panel-6" role="region" aria-labelledby="faq-button-6" aria-hidden="true" inert>
+                <div class="faq-answer__inner"><p>Call us, email us or send the form on this page. We will set up a free discovery call, understand your goals and share a clear scope and quote. Once you are happy, we book your start date and begin with Discover.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT + LEAD FORM
+         FORMSPREE: connected to the endpoint https://formspree.io/f/xdezpqer
+         The AJAX code reads the action URL from the form below automatically.
+         To use a different Formspree form later, replace xdezpqer in the form
+         action with the new form ID. That is the only change needed.
+         If the placeholder YOUR_FORM_ID is put back, the form shows an
+         inline message asking visitors to call or email instead.
+         ============================================================ -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <span class="blob contact__blob-1" aria-hidden="true"></span>
+      <span class="blob contact__blob-2" aria-hidden="true"></span>
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__intro reveal">
+            <p class="eyebrow eyebrow--mango">Start a project</p>
+            <h2 id="contact-title">Have a project in mind? <span class="serif">Let’s make it real.</span></h2>
+            <p class="contact__lead">Tell us a little about your business and what you want to achieve. We will reply with the next steps, a clear scope and an honest opinion. No pressure, no jargon.</p>
+
+            <ul class="contact__list" aria-label="Contact details">
+              <li>
+                <a class="contact-card" href="tel:+919252145887">
+                  <span class="contact-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg></span>
+                  <span class="contact-card__body"><small>Call or WhatsApp</small><span class="contact-card__value">+91 92521 45887</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="contact-card" href="tel:+919352979250">
+                  <span class="contact-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg></span>
+                  <span class="contact-card__body"><small>Second line</small><span class="contact-card__value">+91 93529 79250</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="contact-card" href="mailto:contact@socialpress.in">
+                  <span class="contact-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg></span>
+                  <span class="contact-card__body"><small>Email us</small><span class="contact-card__value">contact@socialpress.in</span></span>
+                </a>
+              </li>
+              <li>
+                <a class="contact-card" href="https://maps.app.goo.gl/iNLs1oNTFXgd9vuu6" target="_blank" rel="noopener noreferrer">
+                  <span class="contact-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg></span>
+                  <span class="contact-card__body"><small>Visit us · opens Google Maps</small><span class="contact-card__value">Makrana, Rajasthan, India 341505</span></span>
+                </a>
+              </li>
+            </ul>
+
+            <p class="contact__hours"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg> Monday to Saturday · 10:00 am – 7:00 pm IST</p>
+
+            <!-- Google Map. The pin is set by the business name and town.
+                 To move the map, change the q= text or use lat,lng coordinates
+                 (current pin: 27.036588, 74.7319414). -->
+            <div class="contact__map reveal">
+              <iframe title="Google Map showing the SocialPress office location in Makrana, Rajasthan" src="https://www.google.com/maps?q=Social+Press+Web+Hosting+and+Designing+Services,+Makrana,+Rajasthan&amp;z=16&amp;hl=en&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+              <div class="contact__map-foot">
+                <span><svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg> Social Press, Makrana, Rajasthan</span>
+                <a class="contact__map-link" href="https://maps.app.goo.gl/iNLs1oNTFXgd9vuu6" target="_blank" rel="noopener noreferrer" aria-label="Open our location in Google Maps (opens in a new tab)">Get directions <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+              </div>
+            </div>
+
+            <!-- Social profiles. EDIT: update these links if a profile changes. -->
+            <div class="contact__social reveal">
+              <span class="contact__social-label">Follow us</span>
+              <a href="https://www.facebook.com/blogdude.in/" target="_blank" rel="noopener noreferrer" aria-label="SocialPress on Facebook (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#icon-facebook"></use></svg> Facebook</a>
+              <a href="https://www.instagram.com/marblewala.in/" target="_blank" rel="noopener noreferrer" aria-label="SocialPress on Instagram (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"></use></svg> Instagram</a>
+              <a href="https://www.linkedin.com/in/srander/" target="_blank" rel="noopener noreferrer" aria-label="SocialPress on LinkedIn (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg> LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="contact__form-wrap reveal" style="--delay: 120ms">
+            <!-- ========================================================
+                 FORMSPREE: action points to https://formspree.io/f/xdezpqer
+                 To change it later, replace xdezpqer with your new form ID.
+                 See README.md.
+                 ======================================================== -->
+            <form id="contact-form" class="contact-form" action="https://formspree.io/f/xdezpqer" method="POST" aria-labelledby="form-title">
+              <div class="form-head">
+                <h3 id="form-title">Request a free quote</h3>
+                <p>Fields marked * are required. We usually reply within one working day.</p>
+              </div>
+
+              <input type="hidden" name="_subject" value="New quote request - SocialPress website">
+              <input class="hp-field" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;">
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Full name <span aria-hidden="true">*</span></label>
+                  <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Priya Sharma" required minlength="2" maxlength="80" aria-describedby="name-error">
+                  <p class="field__error" id="name-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="email">Email address <span aria-hidden="true">*</span></label>
+                  <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@company.com" required maxlength="120" aria-describedby="email-error">
+                  <p class="field__error" id="email-error" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="phone">Phone number <span aria-hidden="true">*</span></label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" required aria-describedby="phone-error">
+                  <p class="field__error" id="phone-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="service">What do you need? <span aria-hidden="true">*</span></label>
+                  <select id="service" name="service" required aria-describedby="service-error">
+                    <option value="" selected disabled>Select a service</option>
+                    <optgroup label="Build">
+                      <option value="Web Projects">Web Projects</option>
+                      <option value="WordPress Website Development">WordPress Website Development</option>
+                      <option value="Node JS project development">Node JS project development</option>
+                      <option value="Shopify Website">Shopify Website</option>
+                      <option value="WooCommerce Stores">WooCommerce Stores</option>
+                      <option value="Web Apps">Web Apps</option>
+                      <option value="Custom Projects">Custom Projects</option>
+                      <option value="WordPress theme and plugin development">WordPress theme / plugin development</option>
+                    </optgroup>
+                    <optgroup label="Grow">
+                      <option value="SEO">SEO</option>
+                      <option value="Digital Marketing">Digital Marketing</option>
+                      <option value="Paid Campaign Manager">Paid Campaign Manager</option>
+                      <option value="Google Paid Campaign">Google Paid Campaign</option>
+                      <option value="Meta Ads">Meta Ads</option>
+                      <option value="PPC agency">PPC agency</option>
+                    </optgroup>
+                    <optgroup label="Not sure yet">
+                      <option value="Not sure yet - please advise">Not sure yet – please advise</option>
+                    </optgroup>
+                  </select>
+                  <p class="field__error" id="service-error" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Tell us about your project <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="4" minlength="10" maxlength="1200" required placeholder="What is your business, and what would success look like?" aria-describedby="message-error message-count"></textarea>
+                <div class="field__meta">
+                  <p class="field__error" id="message-error" aria-live="polite"></p>
+                  <span class="field__count" id="message-count" aria-live="off">0 / 1200</span>
+                </div>
+              </div>
+
+              <button class="btn btn--primary btn--full" id="form-submit" type="submit">
+                <span class="btn__label">Send my enquiry</span>
+                <span class="btn__spinner" aria-hidden="true"></span>
+                <svg class="icon btn__icon" aria-hidden="true"><use href="#icon-arrow"></use></svg>
+              </button>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>
+                <p></p>
+              </div>
+
+              <p class="form-privacy">
+                <svg class="icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+                <span>We use your details only to reply to this enquiry. We never sell your information.</span>
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       EDIT: quick links, service links and contact details below.
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo" href="#home" aria-label="SocialPress Media Solutions - back to top">
+            <span class="logo__mark" aria-hidden="true">SP</span>
+            <span class="logo__text">
+              <span class="logo__name">SocialPress</span>
+              <span class="logo__tag">Media Solutions</span>
+            </span>
+          </a>
+          <p>A full-service digital agency from Makrana, Rajasthan. We build websites, web apps and campaigns that help Indian businesses grow with confidence.</p>
+          <p class="footer__tag"><span class="serif">Built in Bharat.</span> Ready for the world.</p>
+          <!-- Social profiles. EDIT: update these links if a profile changes. -->
+          <div class="footer__social">
+            <a href="https://www.facebook.com/blogdude.in/" target="_blank" rel="noopener noreferrer" aria-label="SocialPress on Facebook (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#icon-facebook"></use></svg></a>
+            <a href="https://www.instagram.com/marblewala.in/" target="_blank" rel="noopener noreferrer" aria-label="SocialPress on Instagram (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"></use></svg></a>
+            <a href="https://www.linkedin.com/in/srander/" target="_blank" rel="noopener noreferrer" aria-label="SocialPress on LinkedIn (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg></a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-label="Quick links">
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Our Work</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#founders">Founders</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Services">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#contact-form" data-service="Web Projects">Web Development</a></li>
+            <li><a href="#contact-form" data-service="WordPress Website Development">WordPress Development</a></li>
+            <li><a href="#contact-form" data-service="Shopify Website">Shopify &amp; WooCommerce</a></li>
+            <li><a href="#contact-form" data-service="Web Apps">Web Apps &amp; Node.js</a></li>
+            <li><a href="#contact-form" data-service="SEO">SEO Services</a></li>
+            <li><a href="#contact-form" data-service="Google Paid Campaign">Google Paid Campaign</a></li>
+            <li><a href="#contact-form" data-service="Meta Ads">Meta Ads</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h3>Get in touch</h3>
+          <ul class="footer__contact">
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><a href="tel:+919252145887">+91 92521 45887</a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><a href="tel:+919352979250">+91 93529 79250</a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg><a href="mailto:contact@socialpress.in">contact@socialpress.in</a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg><address>Makrana, Rajasthan,<br>India 341505</address></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> SocialPress Media Solutions. All rights reserved.</p>
+        <p>Founded by Suresh Kumar &amp; Sikander Rander · Makrana, Rajasthan</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"></use></svg>
+  </button>
+
+  <script>
+  (function () {
+    'use strict';
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    /* ---------- 1. Scroll reveal (kept first so content never stays hidden) ---------- */
+    (function initReveal() {
+      var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+      if (!items.length) return;
+      if (!('IntersectionObserver' in window) || reduceMotion.matches) {
+        items.forEach(function (el) { el.classList.add('is-visible'); });
+        return;
+      }
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      items.forEach(function (el) { observer.observe(el); });
+    })();
+
+    /* ---------- 2. Sticky header, back-to-top and scrollspy ---------- */
+    var header = document.getElementById('site-header');
+    var backToTop = document.getElementById('back-to-top');
+    var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav__link'));
+    function onScroll() {
+      var y = window.scrollY || window.pageYOffset;
+      if (header) header.classList.toggle('is-scrolled', y > 24);
+      if (backToTop) backToTop.classList.toggle('is-visible', y > 560);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    if (backToTop) {
+      backToTop.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+        var brand = document.querySelector('.site-header .logo');
+        if (brand) brand.focus({ preventScroll: true });
+      });
+      var formWrap = document.querySelector('.contact__form-wrap');
+      if (formWrap && 'IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+          backToTop.classList.toggle('is-suppressed', entries[0].isIntersecting);
+        }, { threshold: 0.05 }).observe(formWrap);
+      }
+      var footer = document.querySelector('.site-footer');
+      if (footer && 'IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+          backToTop.classList.toggle('is-suppressed-footer', entries[0].isIntersecting);
+        }, { threshold: 0.05 }).observe(footer);
+      }
+    }
+    (function initScrollspy() {
+      if (!('IntersectionObserver' in window) || !navLinks.length) return;
+      var map = {};
+      navLinks.forEach(function (link) {
+        var id = link.getAttribute('href');
+        if (id && id.charAt(0) === '#') map[id.slice(1)] = link;
+      });
+      var sections = Object.keys(map).map(function (id) { return document.getElementById(id); }).filter(Boolean);
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach(function (link) { link.classList.remove('is-active'); link.removeAttribute('aria-current'); });
+          var active = map[entry.target.id];
+          if (active) { active.classList.add('is-active'); active.setAttribute('aria-current', 'location'); }
+        });
+      }, { rootMargin: '-42% 0px -52% 0px', threshold: 0 });
+      sections.forEach(function (section) { spy.observe(section); });
+    })();
+
+    /* ---------- 3. Mobile menu ---------- */
+    (function initMobileMenu() {
+      var toggle = document.getElementById('nav-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (!toggle || !menu) return;
+      function setMenu(open) {
+        toggle.classList.toggle('is-open', open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        menu.hidden = !open;
+        if (header) header.classList.toggle('menu-open', open);
+      }
+      toggle.addEventListener('click', function () {
+        setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+      });
+      menu.addEventListener('click', function (event) {
+        if (event.target.closest('a')) setMenu(false);
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+          setMenu(false);
+          toggle.focus();
+        }
+      });
+      document.addEventListener('click', function (event) {
+        if (toggle.getAttribute('aria-expanded') === 'true' && header && !header.contains(event.target)) setMenu(false);
+      });
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 980 && toggle.getAttribute('aria-expanded') === 'true') setMenu(false);
+      });
+    })();
+
+    /* ---------- 4. Hero video: pause for reduced motion or data saver ---------- */
+    (function initHeroVideo() {
+      var video = document.getElementById('hero-video');
+      if (!video) return;
+      var connection = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+      function shouldPause() { return reduceMotion.matches || Boolean(connection && connection.saveData); }
+      function apply() {
+        video.muted = true;
+        if (shouldPause()) {
+          video.pause();
+        } else {
+          var promise = video.play();
+          if (promise && typeof promise.catch === 'function') promise.catch(function () { /* poster image stays visible */ });
+        }
+      }
+      apply();
+      if (typeof reduceMotion.addEventListener === 'function') reduceMotion.addEventListener('change', apply);
+    })();
+
+    /* ---------- 5. Stats counters ---------- */
+    /* Reads data-count and data-suffix from each .stat__value in the HTML. */
+    (function initCounters() {
+      var counters = Array.prototype.slice.call(document.querySelectorAll('.stat__value'));
+      if (!counters.length || !('IntersectionObserver' in window) || reduceMotion.matches) return;
+      function animate(el) {
+        var target = parseFloat(el.getAttribute('data-count'));
+        var suffix = el.getAttribute('data-suffix') || '';
+        if (isNaN(target)) return;
+        var duration = 1600;
+        var startTime = null;
+        function frame(now) {
+          if (startTime === null) startTime = now;
+          var progress = Math.min((now - startTime) / duration, 1);
+          var eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.round(target * eased) + suffix;
+          if (progress < 1) window.requestAnimationFrame(frame);
+        }
+        window.requestAnimationFrame(frame);
+      }
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            animate(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.55 });
+      counters.forEach(function (el) { observer.observe(el); });
+    })();
+
+    /* ---------- 6. FAQ accordion ---------- */
+    (function initFaq() {
+      var items = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+      if (!items.length) return;
+      function setItem(item, open) {
+        var button = item.querySelector('.faq-question');
+        var panel = item.querySelector('.faq-answer');
+        if (!button || !panel) return;
+        item.classList.toggle('is-open', open);
+        button.setAttribute('aria-expanded', open ? 'true' : 'false');
+        panel.setAttribute('aria-hidden', open ? 'false' : 'true');
+        if (open) panel.removeAttribute('inert'); else panel.setAttribute('inert', '');
+      }
+      items.forEach(function (item) {
+        var button = item.querySelector('.faq-question');
+        if (!button) return;
+        setItem(item, item.classList.contains('is-open'));
+        button.addEventListener('click', function () {
+          var willOpen = !item.classList.contains('is-open');
+          items.forEach(function (other) { setItem(other, other === item ? willOpen : false); });
+        });
+      });
+    })();
+
+    /* ---------- 7. Service links pre-select the matching form option ---------- */
+    (function initServicePrefill() {
+      var select = document.getElementById('service');
+      if (!select) return;
+      Array.prototype.slice.call(document.querySelectorAll('[data-service]')).forEach(function (link) {
+        link.addEventListener('click', function () {
+          var wanted = link.getAttribute('data-service');
+          var match = Array.prototype.slice.call(select.options).some(function (option) { return option.value === wanted; });
+          if (!match) return;
+          select.value = wanted;
+          select.dispatchEvent(new Event('change', { bubbles: true }));
+        });
+      });
+    })();
+
+    /* ---------- 8. Current year in footer ---------- */
+    (function initYear() {
+      var year = document.getElementById('year');
+      if (year) year.textContent = String(new Date().getFullYear());
+    })();
+
+    /* ---------- 9. Contact form: validation + Formspree AJAX ---------- */
+    (function initContactForm() {
+      var form = document.getElementById('contact-form');
+      if (!form) return;
+
+      // Use our own inline validation messages in supporting browsers.
+      form.noValidate = true;
+
+      var submitBtn = document.getElementById('form-submit');
+      var submitLabel = submitBtn ? submitBtn.querySelector('.btn__label') : null;
+      var statusBox = document.getElementById('form-status');
+      var statusText = statusBox ? statusBox.querySelector('p') : null;
+      var statusIcon = statusBox ? statusBox.querySelector('use') : null;
+      var messageEl = form.elements.message;
+      var messageCount = document.getElementById('message-count');
+
+      var rules = {
+        name: {
+          errorId: 'name-error',
+          validate: function (value) {
+            return value.trim().length >= 2 ? '' : 'Please enter your full name.';
+          }
+        },
+        email: {
+          errorId: 'email-error',
+          validate: function (value) {
+            return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value.trim()) ? '' : 'Please enter a valid email address.';
+          }
+        },
+        phone: {
+          errorId: 'phone-error',
+          validate: function (value) {
+            var digits = value.replace(/\D/g, '');
+            if (digits.length === 12 && digits.indexOf('91') === 0) digits = digits.slice(2);
+            else if (digits.length === 11 && digits.charAt(0) === '0') digits = digits.slice(1);
+            return /^[6-9]\d{9}$/.test(digits) ? '' : 'Enter a valid 10-digit Indian mobile number.';
+          }
+        },
+        service: {
+          errorId: 'service-error',
+          validate: function (value) {
+            return value ? '' : 'Please choose a service.';
+          }
+        },
+        message: {
+          errorId: 'message-error',
+          validate: function (value) {
+            return value.trim().length >= 10 ? '' : 'Please add a few details (at least 10 characters).';
+          }
+        }
+      };
+
+      function setFieldError(name, message) {
+        var field = form.elements[name];
+        var errorEl = document.getElementById(rules[name].errorId);
+        if (!field || !errorEl) return;
+        errorEl.textContent = message;
+        field.setAttribute('aria-invalid', message ? 'true' : 'false');
+        var wrapper = field.closest('.field');
+        if (wrapper) wrapper.classList.toggle('has-error', Boolean(message));
+      }
+
+      function validateField(name) {
+        var field = form.elements[name];
+        if (!field) return true;
+        var message = rules[name].validate(field.value);
+        setFieldError(name, message);
+        return !message;
+      }
+
+      function updateCount() {
+        if (messageEl && messageCount) messageCount.textContent = messageEl.value.length + ' / 1200';
+      }
+
+      function hideStatus() {
+        if (!statusBox) return;
+        statusBox.hidden = true;
+        statusBox.className = 'form-status';
+        if (statusText) statusText.textContent = '';
+      }
+
+      function showStatus(type, message, moveFocus) {
+        if (!statusBox || !statusText) return;
+        statusBox.className = 'form-status is-' + type;
+        statusText.textContent = message;
+        if (statusIcon) statusIcon.setAttribute('href', type === 'success' ? '#icon-check' : '#icon-close');
+        statusBox.hidden = false;
+        if (moveFocus !== false) statusBox.focus({ preventScroll: false });
+      }
+
+      function setLoading(loading) {
+        if (!submitBtn) return;
+        submitBtn.disabled = loading;
+        submitBtn.classList.toggle('is-loading', loading);
+        submitBtn.setAttribute('aria-busy', loading ? 'true' : 'false');
+        if (submitLabel) submitLabel.textContent = loading ? 'Sending…' : 'Send my enquiry';
+      }
+
+      Object.keys(rules).forEach(function (name) {
+        var field = form.elements[name];
+        if (!field) return;
+        var eventName = field.tagName === 'SELECT' ? 'change' : 'input';
+        field.addEventListener('blur', function () { validateField(name); });
+        field.addEventListener(eventName, function () {
+          var wrapper = field.closest('.field');
+          if (wrapper && wrapper.classList.contains('has-error')) validateField(name);
+          if (name === 'message') updateCount();
+        });
+      });
+
+      if (messageEl) {
+        messageEl.addEventListener('input', updateCount);
+        updateCount();
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        hideStatus();
+
+        var firstInvalid = null;
+        Object.keys(rules).forEach(function (name) {
+          if (!validateField(name) && !firstInvalid) firstInvalid = form.elements[name];
+        });
+
+        if (firstInvalid) {
+          showStatus('error', 'Please fix the highlighted fields and try again.', false);
+          firstInvalid.focus();
+          return;
+        }
+
+        var endpoint = form.getAttribute('action') || '';
+        if (endpoint.indexOf('YOUR_FORM_ID') !== -1) {
+          // Safety check: if the YOUR_FORM_ID placeholder is put back, show an inline
+          // message asking visitors to call or email instead of failing silently. See README.md.
+          showStatus('error', 'This form is not connected yet. Please call us on +91 92521 45887 or email contact@socialpress.in, and we will help right away.');
+          return;
+        }
+
+        setLoading(true);
+        var controller = typeof AbortController === 'function' ? new AbortController() : null;
+        var timer = controller ? window.setTimeout(function () { controller.abort(); }, 15000) : null;
+
+        fetch(endpoint, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' },
+          signal: controller ? controller.signal : undefined
+        }).then(function (response) {
+          if (timer) window.clearTimeout(timer);
+          return response.json().catch(function () { return null; }).then(function (data) {
+            return { ok: response.ok, data: data };
+          });
+        }).then(function (result) {
+          if (result.ok) {
+            var firstName = form.elements.name.value.trim().split(/\s+/)[0];
+            form.reset();
+            updateCount();
+            Object.keys(rules).forEach(function (name) { setFieldError(name, ''); });
+            showStatus('success', 'Thank you' + (firstName ? ', ' + firstName : '') + '! Your enquiry has been sent. We will get back to you within one working day.');
+          } else {
+            var detail = result.data && Array.isArray(result.data.errors)
+              ? result.data.errors.map(function (item) { return item.message; }).filter(Boolean).join(' ')
+              : '';
+            showStatus('error', detail || 'We could not send your enquiry. Please try again, or call us on +91 92521 45887.');
+          }
+        }).catch(function (error) {
+          if (timer) window.clearTimeout(timer);
+          if (error && error.name === 'AbortError') {
+            showStatus('error', 'The request took too long. Please try again, or call us on +91 92521 45887.');
+          } else {
+            showStatus('error', 'We could not send your enquiry. Please check your connection and try again, or call us on +91 92521 45887.');
+          }
+        }).then(function () {
+          setLoading(false);
+        });
+      });
+    })();
+  })();
+  </script>
+</body>
+</html>
